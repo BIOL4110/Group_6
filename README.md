@@ -1,6 +1,7 @@
 # Group_6
 Group Project for BIOL 4110
 
+
 project-name/
 ├── README.md
 ├── team_agreement.md
@@ -18,3 +19,7 @@ project-name/
 │   ├── figures/
 │   └── tables/
 └── docs/               # data dictionary, notes, report drafts
+
+Tatum Moskal 1291836
+Corry Fanelli 1278284
+
