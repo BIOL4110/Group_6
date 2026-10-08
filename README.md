@@ -1,4 +1,20 @@
 # Group_6
 Group Project for BIOL 4110
 
-Tatum Moskal 1291836
+project-name/
+├── README.md
+├── team_agreement.md
+├── project-name.Rproj
+├── data/
+│   ├── raw/            # original files, never edited
+│   └── clean/          # written by scripts
+├── scripts/
+│   ├── 01_download_data.R
+│   ├── 02_clean_data.R
+│   ├── 03_explore.R
+│   ├── 04_models.R
+│   └── 05_figures.R
+├── output/
+│   ├── figures/
+│   └── tables/
+└── docs/               # data dictionary, notes, report drafts
