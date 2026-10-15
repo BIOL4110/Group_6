@@ -4,7 +4,7 @@ Group Project for BIOL 4110
 
 project-name/
 ├── README.md
-├── team_agreement.md
+├── [team_agreement.md](https://github.com/BIOL4110/Group_6/blob/main/team_agreement.md)
 ├── project-name.Rproj
 ├── data/
 │   ├── raw/            # original files, never edited
