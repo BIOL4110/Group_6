@@ -1,0 +1,5350 @@
+
+   
+      
+         uid=MCR,o=lter,dc=ecoinformatics,dc=org
+         all
+      
+      
+         public
+         read
+      
+   
+   
+      doi:10.6073/pasta/316cb0384fb0b7f96818c2ce9fbb8c18MCR LTER: Coral Reef: Corallivorous nudibranch responses to bleached and healthy corals
+      
+         Moorea Coral Reef LTER
+         			Marine Science Institute
+			University of California
+			Santa Barbara, CA 93106-6150  USA
+         http://mcr.lternet.edu/
+         017vyhs10
+      
+      
+         Stephanie Bilodeau
+         Graduate Student
+         sbilodeau@gatech.edu
+         0000-0002-8818-5534
+      
+      
+         Mark Hay
+         Principle Investigator
+         0000-0002-6130-9349
+      
+      
+         Moorea Coral Reef LTER
+         Information Manager
+         017vyhs10
+      
+      2026-07-03
+      
+         These data were generated in support of the manuscript: Bilodeau SM and Hay ME (2026) Recent stresses and maladaptive behavior: a specialist coral predator does not choose healthy over bleached corals despite strong impacts on consumer fitness. Marine Ecology Progress Series.
+         
+         https://doi.org/10.3354/meps15221
+         
+         We investigated the host preferences of corallivorous nudibranch Tenellia lugubris in Moorea, French Polynesia and the consequence of those preferences. We assessed nudibranch preference for various species of corals, bleached and unbleached corals, and corals occupied by co-occurring crabs and snails. We measured the nudibranchs' ability to chemically respond to healthy and bleached coral cues in a flume and their growth and survival on bleached or healthy corals. We also evaluated nudibranch occurrence in the field, egg laying, and the adverse feeding effects that these corallivores have on Porites corals. These data were collected in 2021 and 2025.
+         
+      
+      
+         LTER
+         MCR
+         Moorea Coral Reef
+      
+      
+         California State University Northridge
+         Gordon and Betty Moore Foundation
+         NSF
+         Richard B. Gump South Pacific Research Station
+         University of California Santa Barbara
+         Institute, Organization, or Funding Agency
+      
+      
+         coral reefs
+         corals
+         gastropods
+         adaptation
+         disturbance patterns
+         invertebrates
+         predation
+         LTER Controlled Vocabulary
+      
+      
+         This data package is released under the Creative Commons license Attribution 4.0 International (CC BY 4.0 , see The Data User has an ethical obligation to cite the data source appropriately in any publication or product that results from its use, and notify the data contact or creator. Communication, collaboration, or co-authorship (as appropriate) with the creators of this data package is encouraged to prevent duplicate research or publication. The Data User is urged to contact the authors of these data if any questions about methodology or results occur. The Data User should realize that these data may be actively used by others for ongoing research and that coordination may be necessary to prevent duplication or inappropriate use. The Data User should realize that misinterpretation may occur if data are used outside of the context of the original study. The Data User should be aware that data are updated periodically and it is the responsibility of the Data User to check for new versions of the data.
+         While substantial efforts are made to ensure the accuracy of data and associated documentation, complete accuracy of data sets cannot be guaranteed. This data package (with its components) is made available "as is" and with no warranty of accuracy or fitness for use. The creators of this data package and the repository where these data were obtained shall not be liable for any damages resulting from misinterpretation, use, or misuse of the data package or its components.
+      
+      https://doi.org/10.6073/pasta/316cb0384fb0b7f96818c2ce9fbb8c18
+         
+            Moorea, French Polynesia
+            
+               -150.0
+               -149.67
+               -17.45
+               -17.62
+            
+         
+         
+            
+               
+                  2021-06-10
+               
+               
+                  2025-04-17
+               
+            
+         
+         
+            
+               Kingdom
+               Animalia
+               animals
+               urn:lsid:marinespecies.org:taxname:2
+               
+                  Phylum
+                  Mollusca
+                  molluscs
+                  urn:lsid:marinespecies.org:taxname:51
+                  
+                     Class
+                     Gastropoda
+                     gastropods
+                     snails
+                     snails and slugs
+                     urn:lsid:marinespecies.org:taxname:101
+                     
+                        Subclass
+                        Heterobranchia
+                        urn:lsid:marinespecies.org:taxname:14712
+                        
+                           Infraclass
+                           Euthyneura
+                           urn:lsid:marinespecies.org:taxname:1057247
+                           
+                              Superorder
+                              Nudipleura
+                              urn:lsid:marinespecies.org:taxname:411966
+                              
+                                 Order
+                                 Nudibranchia
+                                 nudibranch
+                                 nudibranchs
+                                 sea slugs
+                                 urn:lsid:marinespecies.org:taxname:1762
+                                 
+                                    Suborder
+                                    Cladobranchia
+                                    urn:lsid:marinespecies.org:taxname:827889
+                                    
+                                       Superfamily
+                                       Fionoidea
+                                       urn:lsid:marinespecies.org:taxname:412646
+                                       
+                                          Family
+                                          Trinchesiidae
+                                          urn:lsid:marinespecies.org:taxname:151283
+                                          
+                                             Genus
+                                             Tenellia
+                                             urn:lsid:marinespecies.org:taxname:138545
+                                             
+                                                Species
+                                                Tenellia lugubris
+                                                Porites Coral-eater
+                                                urn:lsid:marinespecies.org:taxname:890628
+                                             
+                                          
+                                       
+                                    
+                                 
+                              
+                           
+                        
+                     
+                  
+               
+            
+         
+      
+      
+         
+            This dataset is in support of a completed project and will not be updated further. 
+         
+         notPlanned
+      
+      
+         Moorea Coral Reef LTER
+         Information Manager
+         			Marine Science Institute
+			University of California
+			Santa Barbara, CA 93106-6150  USA
+         805.893.2071
+         mcrlter@msi.ucsb.edu
+         http://mcr.lternet.edu/
+         017vyhs10
+      
+      
+         Environmental Data Initiative
+         info@edirepository.org
+         https://edirepository.org
+         0330j0z60
+      
+      Environmental Data Initiative
+      
+         
+            
+               All choice assays were conducted in 20 x 14 x 3 cm (length, width, depth) open-topped plastic boxes in a water table at the Richard B. Gump station on the north shore of Moorea. Adult Tenellia lugubris nudibranchs were scored based on which coral fragment they associated with at multiple timepoints. Coral fragments in each assay differed by species, by health (healthy vs. bleached), or by occupancy by a crab or coral-eating snail. Data included here and used in our analysis is for the timepoint(s) where the most individuals made a clear choice. All choice assays from a single year (2021 or 2025) are combined in a single data table and can be easily separated by assay using the associated ChoiceAssays R script (available on GitHub). 
+               
+               Additional methodological details can be found in the associated manuscript. Code for all statistical analyses of this data is available on GitHub. 
+            
+            
+               GitHub Repository
+               
+                  Stephanie Bilodeau
+                  Graduate Student
+                  sbilodeau@gatech.edu
+                  0000-0002-8818-5534
+               
+               
+                  
+                     Supporting code for Bilodeau SM and Hay ME (2026) Recent stresses and maladaptive behavior: a specialist coral predator does not choose healthy over bleached corals despite strong impacts on consumer fitness. Marine Ecology Progress Series.
+                     https://github.com/s-bilodeau/Nudibranchs-and-coral-bleaching/tree/main
+                  
+               
+               
+                  Stephanie Bilodeau
+                  Graduate Student
+                  sbilodeau@gatech.edu
+                  0000-0002-8818-5534
+               
+            
+         
+         
+            
+               Nudibranch positioning on single coral fragments left in their containers overnight was also recorded. Notes on whether each individual remained in contact with the coral throughout the assay and whether or not they moved to more exposed positions over time are recorded in the dataset as binary indicators (1 = yes, 0 = no). 
+               
+               Flume assays were conducted overnight in a darkened room by a single researcher with a red headlamp. Each nudibranch was presented simultaneously with two streams from different water sources in a modified 23 cm Atema flume. Nudibranch position was scored every 30 s for 15 minutes, and each individual was run twice with the water sources on opposite sides of the flume in a randomized order. Data from two choices are presented here: Porites rus cues vs. unconditioned seawater and bleached P. rus cues vs. healthy P. rus cues. Each data table also includes the combined number of timepoints and combined percent time spent in the cue source across both trials for each individual, with and without adjustment for “no choice” timepoints where the nudibranch was in the middle of the flume.
+               
+               Juvenile nudibranchs (0.4-3.8 mm length) were raised on one of four hosts: healthy P. rus, healthy Porites lobata, bleached P. rus, or Acropora pulchra (a coral they do not naturally utilize). Each individual nudibranch was measured by photographing it next to a scale bar under a dissecting scope at 8x magnification. It was then housed in a 200 mL plastic cup (8.2 cm height, 7 cm diameter) with a small fragment of coral on which to feed. Seawater in each cup was refreshed daily. Juvenile survival and growth were assessed after six days. Growth was calculated as change in length, measured from included photographs using ImageJ. The black marker "scale bar" drawn in each image is 1.35 mm at its longest point. 
+               
+               
+               One hundred small (2.5-22 cm diameter) P. rus colonies were surveyed for nudibranchs and eggs in a <2 m deep backreef environment on the north shore of Moorea (17.4889°S, 149.8821°W) in 2025. The presence of other invertebrates on each coral colony was also recorded. Similarly-sized sections of larger P. lobata colonies were also surveyed and are included here but were not reported in our final analysis due to our inability to access the underside of these corals, which is where most nudibranchs were found on P. rus. 
+               
+               
+               To estimate the quantity of eggs produced by T. lugubris, freshly-laid egg masses from nudibranchs in the water tables were photographed under a microscope and the number of eggs in each mass counted. Initial hand-counts conducted in the field were verified (and corrected as necessary) by notating individual eggs in each photograph using ImageJ. Egg laying was also tracked for nudibranchs housed in the water table to estimate the approximate number of eggs produced by one adult in 24 h.
+               
+               
+               Nudibranch damage to host P. rus corals was assessed by measuring the corals' photosynthetic activity with pulse amplitude modulation (PAM) fluorometry using a Diving-PAM before and after exposure to nudibranchs. Per manufacturer instructions (Heinz Walz Underwater Fluorometer Diving-PAM), the fiber optic probe was held ~10 mm away from the coral and braced on the side of the coral container to prevent movement during readings. For all P. rus measurements, measuring light intensity was set at 6, gain at 10, saturation pulse duration at 0.8 s, and intensity at 9; all other settings used the device defaults. Measurements were taken in ambient light, and corals were not dark adapted. Three measurements were taken over the healthiest-looking parts of the coral and over visibly damaged parts (as applicable). Baseline measurements of each fragment were taken at 5 PM local time on the first day of nudibranch exposure. Post-exposure "damaged" and "healthy" readings from these corals were taken at 5 PM on the day when approximately 75% of the coral was visibly damaged and the coral was removed from the nudibranch. 
+               
+               To generate bleached corals for flume assays, fragments from eight source colonies were placed in an 11.4 L acrylic tank (22.5 x 22.5 x 22.5 cm) and the temperature gradually raised from 29 °C (ambient seawater temperature) to 34 °C over 11 days. Corresponding “healthy” cue fragments were placed in a similar tank that remained unheated over the same time period, before being used in the flume assays. PAM readings taken on day 5 and day 11 were used to verify visual classification of bleached and healthy corals in these two treatments. PAM measurements from the healthy (unheated) fragments were also used as no-nudibranch controls to compare to coral fragments exposed to nudibranchs. 
+            
+         
+      
+      
+         The Moorea Coral Reef (MCR) LTER
+         
+            Russell Schmitt
+            Moorea Coral Reef LTER
+            Lead Principal Investigator
+            			Marine Science Institute
+			University of California
+			Santa Barbara, CA 93106-6150  USA
+            805.893.3777
+            schmitt@lifesci.ucsb.edu
+            http://mcr.lternet.edu/
+            0000-0002-9674-4244
+            Principal Investigator
+         
+         
+            Sally Holbrook
+            Moorea Coral Reef LTER
+            Principal Investigator
+            			Marine Science Institute
+			University of California
+			Santa Barbara, CA 93106-6150  USA
+            805.893.3777
+            holbrook@lifesci.ucsb.edu
+            http://mcr.lternet.edu/
+            0000-0002-3015-3484
+            Principal Investigator
+         
+         
+            Peter Edmunds
+            Moorea Coral Reef LTER
+            Principal Investigator
+            			Department of Biological Sciences, California State University
+			18111 Nordhoff Street
+			Northridge, CA 91330-8303  USA
+            818.677.2502
+            peter.edmunds@csun.edu
+            http://mcr.lternet.edu/
+            0000-0002-9039-9347
+            Principal Investigator
+         
+         
+            Robert Carpenter
+            Moorea Coral Reef LTER
+            Principal Investigator
+            			Department of Biological Sciences, California State University
+			18111 Nordhoff Street
+			Northridge, CA 91330-8303  USA
+            818-677-3256
+            818-677-2034
+            robert.carpenter@csun.edu
+            http://mcr.lternet.edu/
+            0000-0003-4232-1868
+            Principal Investigator
+         
+         
+            Deron Burkepile
+            Moorea Coral Reef LTER
+            Principle Investigator
+            			Marine Science Institute, University of California,
+			Santa Barbara, CA 93106-6150  United States
+            dburkepile@ucsb.edu
+            0000-0002-0427-0484
+            Principle Investigator
+         
+         
+            This material uses data collected by the U.S. National Science Foundation's (NSF) Moorea Coral Reef Long Term Ecological Research (MCR LTER) site under Grant No. OCE 2224354 (and earlier awards). Additional financial support to the MCR LTER site was provided through a generous gift from the Gordon and Betty Moore Foundation. Research was completed under permits issued by the French Polynesian Government (Délégation à la Recherche) and the Haut-commissariat de la République en Polynésie Francaise (DTRT) (Protocole d'Accueil 2005-2026).
+            
+            With respect to the spelling of Moorea, we followed the Raapoto transcription system that is adhered to by a large segment of the Tahitian community but also recognizes other community members follow the Te Fare Vāna’a transcription system where the island name is spelled with an ’eta (Mo’orea).
+         
+         
+            NSF (LTER) MCR I #OCE-0417412, MCR II #OCE-1026851, MCR IIb #OCE-1236905, MCR III #OCE-1637396, and MCR IV #OCE-2224354
+         
+         
+            National Science Foundation
+            http://dx.doi.org/10.13039/100000001
+            0417412
+            LTER: Long-Term Dynamics of a Coral Reef Ecosystem
+            https://www.nsf.gov/awardsearch/showAward?AWD_ID=0417412
+         
+         
+            National Science Foundation
+            http://dx.doi.org/10.13039/100000001
+            1026851
+            LTER: MCR II - Long-Term Dynamics of a Coral Reef Ecosystem
+            https://www.nsf.gov/awardsearch/showAward?AWD_ID=1026851
+         
+         
+            National Science Foundation
+            http://dx.doi.org/10.13039/100000001
+            1236905
+            LTER: MCR IIB: Long-Term Dynamics of a Coral Reef Ecosystem
+            https://www.nsf.gov/awardsearch/showAward?AWD_ID=1236905
+         
+         
+            National Science Foundation
+            1637396
+            LTER: MCR III: Long-Term Dynamics of a Coral Reef Ecosystem
+            https://www.nsf.gov/awardsearch/showAward?AWD_ID=1637396&HistoricalAwards=false
+         
+         
+            National Science Foundation
+            2224354
+            LTER: MCR IV: Long-Term Dynamics of a Coral Reef Ecosystem
+            https://www.nsf.gov/awardsearch/showAward?AWD_ID=2224354&HistoricalAwards=false
+         
+      
+      
+         2025 Choice Assays
+         Contains (in order) positioning assay, conspecific, crab, and snail choice assays, and juvenile bleaching choice assay results
+         
+            All2025ChoiceAssays.csv
+            3661
+            e1c1ef4e00f2e02cc4677a620d2b511a
+            
+               
+                  1
+                  \r\n
+                  column
+                  
+                     ,
+                     "
+                  
+               
+            
+            
+               
+                  https://pasta.lternet.edu/package/data/eml/knb-lter-mcr/2018/1/2a1c2d889e80076dfae7d9eac8b03eaa
+               
+            
+         
+         
+            
+               Individual
+               Individual
+               Individual nudibranch; largely corresponds to UID but repeats for adults and juveniles
+               string
+               
+                  
+                     
+                        
+                           text
+                        
+                     
+                  
+               
+            
+            
+               UID
+               UID
+               Unique identifier for an individual nudibranch across multiple assays
+               string
+               
+                  
+                     
+                        
+                           text
+                        
+                     
+                  
+               
+            
+            
+               Positioning_7.5hrs_daylight
+               Positioning_7.5hrs_daylight
+               Nudibranch position on the coral after 7.5 hrs (afternoon)
+               string
+               
+                  
+                     
+                        
+                           text
+                        
+                     
+                  
+               
+               
+                  NA
+                  No clear choice was made
+               
+               
+                  X
+                  The individual did not participate in this assay
+               
+               
+                  MISSING
+                  The nudibranch was unable to be located at this timepoint.
+               
+            
+            
+               Positioning_15hrs_midnight
+               Positioning_15hrs_midnight
+               Nudibranch position on the coral after 15 hours (midnight)
+               string
+               
+                  
+                     
+                        
+                           
+                              Bottom
+                              Bottom
+                           
+                           
+                              Mid
+                              Mid
+                           
+                           
+                              Side
+                              Side
+                           
+                           
+                              X
+                              The individual did not participate in this assay
+                           
+                        
+                     
+                  
+               
+               
+                  NA
+                  No clear choice was made
+               
+               
+                  X
+                  The individual did not participate in this assay
+               
+               
+                  MISSING
+                  The nudibranch was unable to be located at this timepoint.
+               
+            
+            
+               Positioning_20hrs_pre-dawn
+               Positioning_20hrs_pre-dawn
+               Nudibranch position on the coral after 20 hours (before dawn)
+               string
+               
+                  
+                     
+                        
+                           
+                              Bottom
+                              Bottom
+                           
+                           
+                              Mid
+                              Mid
+                           
+                           
+                              Side
+                              Side
+                           
+                           
+                              Top
+                              Top
+                           
+                           
+                              X
+                              The individual did not participate in this assay
+                           
+                        
+                     
+                  
+               
+               
+                  NA
+                  No clear choice was made
+               
+               
+                  X
+                  The individual did not participate in this assay
+               
+               
+                  MISSING
+                  The nudibranch was unable to be located at this timepoint.
+               
+            
+            
+               More_exposed_over_time
+               More_exposed_over_time
+               Identifies if the nudibranch moved to a more exposed position over time (1=yes, 0=no)
+               string
+               
+                  
+                     
+                        
+                           
+                              -1
+                              Yes
+                           
+                           
+                              0
+                              No
+                           
+                           
+                              1
+                              Yes
+                           
+                           
+                              X
+                              The individual did not participate in this assay
+                           
+                        
+                     
+                  
+               
+               
+                  NA
+                  No clear choice was made
+               
+               
+                  X
+                  The individual did not participate in this assay
+               
+               
+                  MISSING
+                  The nudibranch was unable to be located at this timepoint.
+               
+            
+            
+               On_coral_whole_time
+               On_coral_whole_time
+               Identifies if the nudibranch remained on the coral for the whole assay (1=yes, 0=no)
+               string
+               
+                  
+                     
+                        
+                           
+                              0
+                              No
+                           
+                           
+                              1
+                              Yes
+                           
+                           
+                              X
+                              The individual did not participate in this assay
+                           
+                        
+                     
+                  
+               
+               
+                  NA
+                  No clear choice was made
+               
+               
+                  X
+                  The individual did not participate in this assay
+               
+               
+                  MISSING
+                  The nudibranch was unable to be located at this timepoint.
+               
+            
+            
+               Conspecific_14_hrs
+               Conspecific_14_hrs
+               Nudibranch position after 14 h when offered a choice between a coral skeleton with (T) or without (C) a conspecific; NOC indicates that the conspecific did not remain on the coral.
+               string
+               
+                  
+                     
+                        
+                           
+                              C
+                              Without conspecific
+                           
+                           
+                              NOC
+                              Conspecific did not remain on the coral
+                           
+                           
+                              T
+                              With conspecific
+                           
+                           
+                              X
+                              The individual did not participate in this assay
+                           
+                        
+                     
+                  
+               
+               
+                  NA
+                  No clear choice was made
+               
+               
+                  X
+                  The individual did not participate in this assay
+               
+               
+                  MISSING
+                  The nudibranch was unable to be located at this timepoint.
+               
+            
+            
+               Cyclodius_30min
+               Cyclodius_30min
+               Nudibranch choice after 30 min between a coral with (T) or without (C) a Cyclodius crab
+               string
+               
+                  
+                     
+                        
+                           
+                              C
+                              Without conspecific
+                           
+                           
+                              T
+                              With conspecific
+                           
+                           
+                              X
+                              The individual did not participate in this assay
+                           
+                        
+                     
+                  
+               
+               
+                  NA
+                  No clear choice was made
+               
+               
+                  X
+                  The individual did not participate in this assay
+               
+               
+                  MISSING
+                  The nudibranch was unable to be located at this timepoint.
+               
+            
+            
+               Cyclodius_16hrs
+               Cyclodius_16hrs
+               Nudibranch choice after 16 h between a coral with (T) or without (C) a Cyclodius crab
+               string
+               
+                  
+                     
+                        
+                           
+                              C
+                              Without conspecific
+                           
+                           
+                              MISSING
+                              The nudibranch was unable to be located at this timepoint.
+                           
+                           
+                              T
+                              With conspecific
+                           
+                           
+                              X
+                              The individual did not participate in this assay
+                           
+                        
+                     
+                  
+               
+               
+                  NA
+                  No clear choice was made
+               
+               
+                  X
+                  The individual did not participate in this assay
+               
+               
+                  MISSING
+                  The nudibranch was unable to be located at this timepoint.
+               
+            
+            
+               Coralliophila_60min
+               Coralliophila_60min
+               Nudibranch choice after 1 h between a coral with (T) or without (C) a Coralliophila snail
+               string
+               
+                  
+                     
+                        
+                           
+                              C
+                              Without conspecific
+                           
+                           
+                              T
+                              With conspecific
+                           
+                           
+                              X
+                              The individual did not participate in this assay
+                           
+                        
+                     
+                  
+               
+               
+                  NA
+                  No clear choice was made
+               
+               
+                  X
+                  The individual did not participate in this assay
+               
+               
+                  MISSING
+                  The nudibranch was unable to be located at this timepoint.
+               
+            
+            
+               Coralliophila_16hrs
+               Coralliophila_16hrs
+               Nudibranch choice after 16 h between a coral with (T) or without (C) a Coralliophila snail
+               string
+               
+                  
+                     
+                        
+                           
+                              C
+                              Without conspecific
+                           
+                           
+                              T
+                              With conspecific
+                           
+                           
+                              X
+                              The individual did not participate in this assay
+                           
+                        
+                     
+                  
+               
+               
+                  NA
+                  No clear choice was made
+               
+               
+                  X
+                  The individual did not participate in this assay
+               
+               
+                  MISSING
+                  The nudibranch was unable to be located at this timepoint.
+               
+            
+            
+               Drupella_120min
+               Drupella_120min
+               Nudibranch choice after 120 min between a coral with (T) or without (C) a Drupella snail
+               string
+               
+                  
+                     
+                        
+                           
+                              C
+                              Without conspecific
+                           
+                           
+                              T
+                              With conspecific
+                           
+                           
+                              X
+                              The individual did not participate in this assay
+                           
+                        
+                     
+                  
+               
+               
+                  NA
+                  No clear choice was made
+               
+               
+                  X
+                  The individual did not participate in this assay
+               
+               
+                  MISSING
+                  The nudibranch was unable to be located at this timepoint.
+               
+            
+            
+               Drupella_16hrs
+               Drupella_16hrs
+               Nudibranch choice after 16 h between a coral with (T) or without (C) a Drupella snail
+               string
+               
+                  
+                     
+                        
+                           
+                              C
+                              Without conspecific
+                           
+                           
+                              T
+                              With conspecific
+                           
+                           
+                              X
+                              The individual did not participate in this assay
+                           
+                        
+                     
+                  
+               
+               
+                  NA
+                  No clear choice was made
+               
+               
+                  X
+                  The individual did not participate in this assay
+               
+               
+                  MISSING
+                  The nudibranch was unable to be located at this timepoint.
+               
+            
+            
+               Chlorodiella_60min
+               Chlorodiella_60min
+               Nudibranch choice after 1 h between a coral with (T) or without (C) a Chlorodiella crab
+               string
+               
+                  
+                     
+                        
+                           
+                              C
+                              Without conspecific
+                           
+                           
+                              T
+                              With conspecific
+                           
+                           
+                              X
+                              The individual did not participate in this assay
+                           
+                        
+                     
+                  
+               
+               
+                  NA
+                  No clear choice was made
+               
+               
+                  X
+                  The individual did not participate in this assay
+               
+               
+                  MISSING
+                  The nudibranch was unable to be located at this timepoint.
+               
+            
+            
+               Chlorodiella_16hrs
+               Chlorodiella_16hrs
+               Nudibranch choice after 16 h between a coral with (T) or without (C) a Chlorodiella crab
+               string
+               
+                  
+                     
+                        
+                           
+                              C
+                              Without conspecific
+                           
+                           
+                              T
+                              With conspecific
+                           
+                           
+                              X
+                              The individual did not participate in this assay
+                           
+                        
+                     
+                  
+               
+               
+                  NA
+                  No clear choice was made
+               
+               
+                  X
+                  The individual did not participate in this assay
+               
+               
+                  MISSING
+                  The nudibranch was unable to be located at this timepoint.
+               
+            
+            
+               Chlorodiella_switched_sides
+               Chlorodiella_switched_sides
+               Flag if the Chlorodiella crab switched corals during the experiment (1=yes, 0=no)
+               string
+               
+                  
+                     
+                        
+                           
+                              0
+                              No
+                           
+                           
+                              1
+                              Yes
+                           
+                           
+                              X
+                              The individual did not participate in this assay
+                           
+                        
+                     
+                  
+               
+               
+                  NA
+                  No clear choice was made
+               
+               
+                  X
+                  The individual did not participate in this assay
+               
+               
+                  MISSING
+                  The nudibranch was unable to be located at this timepoint.
+               
+            
+            
+               Juvenile_bleaching_180min
+               Juvenile_bleaching_180min
+               Juvenile nudibranch choice between healthy (H) or bleached (B) coral after 180 min
+               string
+               
+                  
+                     
+                        
+                           
+                              B
+                              Bleached
+                           
+                           
+                              H
+                              Healthy
+                           
+                           
+                              X
+                              The individual did not participate in this assay
+                           
+                        
+                     
+                  
+               
+               
+                  NA
+                  No clear choice was made
+               
+               
+                  X
+                  The individual did not participate in this assay
+               
+               
+                  MISSING
+                  The nudibranch was unable to be located at this timepoint.
+               
+            
+            
+               Juvenile_bleaching_17hrs
+               Juvenile_bleaching_17hrs
+               Juvenile nudibranch choice between healthy (H) or bleached (B) coral after 17 h
+               string
+               
+                  
+                     
+                        
+                           
+                              B
+                              Bleached
+                           
+                           
+                              H
+                              Healthy
+                           
+                           
+                              X
+                              The individual did not participate in this assay
+                           
+                        
+                     
+                  
+               
+               
+                  NA
+                  No clear choice was made
+               
+               
+                  X
+                  The individual did not participate in this assay
+               
+               
+                  MISSING
+                  The nudibranch was unable to be located at this timepoint.
+               
+            
+         
+         no
+         72
+      
+      
+         2021 Choice Assays
+         Contains Porites choice assay, multi-genera coral choice assays, and adult bleaching choice assay results
+         
+            AllTenelliaChoiceAssays2021.csv
+            2007
+            0f78c207d33369af667b513119527bd3
+            
+               
+                  1
+                  \r\n
+                  column
+                  
+                     ,
+                     "
+                  
+               
+            
+            
+               
+                  https://pasta.lternet.edu/package/data/eml/knb-lter-mcr/2018/1/3b04f2b25bbffa727b85f20e0f5647de
+               
+            
+         
+         
+            
+               Individual
+               Individual
+               Individual nudibranch; largely corresponds to UID but repeats for adults and juveniles
+               string
+               
+                  
+                     
+                        
+                           text
+                        
+                     
+                  
+               
+            
+            
+               UID
+               UID
+               Unique identifier for an individual nudibranch across multiple assays
+               string
+               
+                  
+                     
+                        
+                           text
+                        
+                     
+                  
+               
+            
+            
+               Porites_choice_night_240min
+               Porites_choice_night_240min
+               Nudibranch choice after 240 min for Porites rus (RUS) or Porites lobata (POR)
+               string
+               
+                  
+                     
+                        
+                           
+                              POR
+                              Porites rus
+                           
+                           
+                              RUS
+                              Porites lobata
+                           
+                           
+                              X
+                              The individual did not participate in this assay
+                           
+                        
+                     
+                  
+               
+               
+                  NA
+                  No clear choice was made
+               
+               
+                  MISSING
+                  The nudibranch was unable to be located at this timepoint.
+               
+               
+                  X
+                  The individual did not participate in this assay
+               
+            
+            
+               Porites_eggs_laid_overnight
+               Porites_eggs_laid_overnight
+               Indicates if nudibranch laid eggs on the coral overnight (1=yes, 0=no)
+               string
+               
+                  
+                     
+                        
+                           
+                              0
+                              No
+                           
+                           
+                              1
+                              Yes
+                           
+                           
+                              X
+                              The individual did not participate in this assay
+                           
+                        
+                     
+                  
+               
+               
+                  NA
+                  No clear choice was made
+               
+               
+                  MISSING
+                  The nudibranch was unable to be located at this timepoint.
+               
+               
+                  X
+                  The individual did not participate in this assay
+               
+            
+            
+               Coral_choice_120min
+               Coral_choice_120min
+               Nudibranch choice after 120 min between Porites rus (RUS), Porites lobata (POR), Pocillopora damicornis (DAM), Pavona cactus (PAV), and Acropora pulchra (ACR)
+               string
+               
+                  
+                     
+                        
+                           
+                              ACR
+                              Acropora pulchra
+                           
+                           
+                              PAV
+                              Pavona cactus
+                           
+                           
+                              POR
+                              Porites rus
+                           
+                           
+                              RUS
+                              Porites lobata
+                           
+                           
+                              X
+                              The individual did not participate in this assay
+                           
+                        
+                     
+                  
+               
+               
+                  NA
+                  No clear choice was made
+               
+               
+                  MISSING
+                  The nudibranch was unable to be located at this timepoint.
+               
+               
+                  X
+                  The individual did not participate in this assay
+               
+            
+            
+               Coral_choice_night_170min
+               Coral_choice_night_170min
+               Nudibranch choice after 170 min between Porites rus (RUS), Porites lobata (POR), Pocillopora damicornis (DAM), Pavona cactus (PAV), and Acropora pulchra (ACR) in the overnight assay
+               string
+               
+                  
+                     
+                        
+                           
+                              POR
+                              Porites rus
+                           
+                           
+                              RUS
+                              Porites lobata
+                           
+                           
+                              X
+                              The individual did not participate in this assay
+                           
+                        
+                     
+                  
+               
+               
+                  NA
+                  No clear choice was made
+               
+               
+                  MISSING
+                  The nudibranch was unable to be located at this timepoint.
+               
+               
+                  X
+                  The individual did not participate in this assay
+               
+            
+            
+               Coral_choice_night_14hrs
+               Coral_choice_night_14hrs
+               Nudibranch choice after 14 h between Porites rus (RUS), Porites lobata (POR), Pocillopora damicornis (DAM), Pavona cactus (PAV), and Acropora pulchra (ACR) in the overnight assay
+               string
+               
+                  
+                     
+                        
+                           
+                              DAM
+                              Pocillopora damicornis
+                           
+                           
+                              PAV
+                              Pavona cactus
+                           
+                           
+                              POR
+                              Porites rus
+                           
+                           
+                              RUS
+                              Porites lobata
+                           
+                           
+                              X
+                              The individual did not participate in this assay
+                           
+                        
+                     
+                  
+               
+               
+                  NA
+                  No clear choice was made
+               
+               
+                  MISSING
+                  The nudibranch was unable to be located at this timepoint.
+               
+               
+                  X
+                  The individual did not participate in this assay
+               
+            
+            
+               Bleached_choice_45min
+               Bleached_choice_45min
+               Adult nudibranch choice between healthy (H) and bleached (B) Porites rus after 45 min
+               string
+               
+                  
+                     
+                        
+                           
+                              B
+                              Bleached
+                           
+                           
+                              H
+                              Healthy
+                           
+                           
+                              X
+                              The individual did not participate in this assay
+                           
+                        
+                     
+                  
+               
+               
+                  NA
+                  No clear choice was made
+               
+               
+                  MISSING
+                  The nudibranch was unable to be located at this timepoint.
+               
+               
+                  X
+                  The individual did not participate in this assay
+               
+            
+            
+               Bleached_choice_17hrs
+               Bleached_choice_17hrs
+               Adult nudibranch choice between healthy (H) and bleached (B) Porites rus after 17 h
+               string
+               
+                  
+                     
+                        
+                           
+                              B
+                              Bleached
+                           
+                           
+                              H
+                              Healthy
+                           
+                           
+                              X
+                              The individual did not participate in this assay
+                           
+                        
+                     
+                  
+               
+               
+                  NA
+                  No clear choice was made
+               
+               
+                  MISSING
+                  The nudibranch was unable to be located at this timepoint.
+               
+               
+                  X
+                  The individual did not participate in this assay
+               
+            
+            
+               Coral_choice_2_120min
+               Coral_choice_2_120min
+               Nudibranch choice after 120 min between Porites rus (RUS), Pocillopora verrucosa (VER), Montipora efflorescens (MON), and Acropora sp. (ACR)
+               string
+               
+                  
+                     
+                        
+                           
+                              ACR
+                              Acropora pulchra
+                           
+                           
+                              MON
+                              Montipora efflorescens
+                           
+                           
+                              RUS
+                              Porites rus
+                           
+                           
+                              VER
+                              Pocillopora verrucosa
+                           
+                           
+                              X
+                              The individual did not participate in this assay
+                           
+                        
+                     
+                  
+               
+               
+                  NA
+                  No clear choice was made
+               
+               
+                  MISSING
+                  The nudibranch was unable to be located at this timepoint.
+               
+               
+                  X
+                  The individual did not participate in this assay
+               
+            
+            
+               Coral_choice_2_21hrs
+               Coral_choice_2_21hrs
+               Nudibranch choice after 21 h between Porites rus (RUS), Pocillopora verrucosa (VER), Montipora efflorescens (MON), and Acropora sp. (ACR)
+               string
+               
+                  
+                     
+                        
+                           
+                              MON
+                              Montipora efflorescens
+                           
+                           
+                              RUS
+                              Porites rus
+                           
+                           
+                              VER
+                              Pocillopora verrucosa
+                           
+                           
+                              X
+                              The individual did not participate in this assay
+                           
+                        
+                     
+                  
+               
+               
+                  NA
+                  No clear choice was made
+               
+               
+                  MISSING
+                  The nudibranch was unable to be located at this timepoint.
+               
+               
+                  X
+                  The individual did not participate in this assay
+               
+            
+         
+         no
+         60
+      
+      
+         Controls for Nudibranch Damage
+         PAM photosynthesis readings for control corals and corals bleached via heating
+         
+            BleachedControlCoralsPAMdata.csv
+            2341
+            53305e541f486c24ae86b32f576d96b2
+            
+               
+                  1
+                  \r\n
+                  column
+                  
+                     ,
+                     "
+                  
+               
+            
+            
+               
+                  https://pasta.lternet.edu/package/data/eml/knb-lter-mcr/2018/1/ca875cf009b7661aab27319aa821278c
+               
+            
+         
+         
+            
+               CoralFrag
+               CoralFrag
+               Coral fragment (or source colony), with the first number in the fragment name indicating the colony it came from
+               string
+               
+                  
+                     
+                        
+                           text
+                        
+                     
+                  
+               
+               
+                  http://qudt.org/schema/qudt/hasUnit
+                  http://qudt.org/vocab/unit/NUM
+               
+            
+            
+               Treatment
+               Treatment
+               Control or Bleached treatment (for fragments) or Source (for colonies from which fragments were taken)
+               string
+               
+                  
+                     
+                        
+                           
+                              Bleached
+                              Bleached
+                           
+                           
+                              Control
+                              Control
+                           
+                           
+                              Source
+                              Source
+                           
+                        
+                     
+                  
+               
+            
+            
+               3_24_25.1
+               3_24_25.1
+               First PAM reading of effective quantum yield on 2025-03-24 (baseline)
+               integer
+               
+                  
+                     
+                        number
+                     
+                     
+                        integer
+                     
+                  
+               
+               
+                  http://qudt.org/schema/qudt/hasUnit
+                  http://qudt.org/vocab/unit/NUM
+               
+            
+            
+               3_30-25_bleached.1
+               3_30-25_bleached.1
+               First PAM reading of effective quantum yield on 2025-03-30 (after bleaching)
+               float
+               
+                  
+                     
+                        number
+                     
+                     
+                        real
+                     
+                  
+               
+               
+                  NA
+                  Not applicable as source colonies were only measured at the baseline timepoint
+               
+               
+                  http://qudt.org/schema/qudt/hasUnit
+                  http://qudt.org/vocab/unit/NUM
+               
+            
+            
+               3_24_25.2
+               3_24_25.2
+               Second PAM reading of effective quantum yield on 2025-03-24 (baseline)
+               integer
+               
+                  
+                     
+                        number
+                     
+                     
+                        integer
+                     
+                  
+               
+               
+                  http://qudt.org/schema/qudt/hasUnit
+                  http://qudt.org/vocab/unit/NUM
+               
+            
+            
+               3_30-25_bleached.2
+               3_30-25_bleached.2
+               Second PAM reading of effective quantum yield on 2025-03-30 (after bleaching)
+               float
+               
+                  
+                     
+                        number
+                     
+                     
+                        real
+                     
+                  
+               
+               
+                  NA
+                  Not applicable as source colonies were only measured at the baseline timepoint
+               
+               
+                  http://qudt.org/schema/qudt/hasUnit
+                  http://qudt.org/vocab/unit/NUM
+               
+            
+            
+               3_24_25.3
+               3_24_25.3
+               Third PAM reading of effective quantum yield on 2025-03-24 (baseline)
+               integer
+               
+                  
+                     
+                        number
+                     
+                     
+                        integer
+                     
+                  
+               
+               
+                  http://qudt.org/schema/qudt/hasUnit
+                  http://qudt.org/vocab/unit/NUM
+               
+            
+            
+               3_30-25_bleached.3
+               3_30-25_bleached.3
+               Third PAM reading of effective quantum yield on 2025-03-30 (after bleaching)
+               float
+               
+                  
+                     
+                        number
+                     
+                     
+                        real
+                     
+                  
+               
+               
+                  NA
+                  Not applicable as source colonies were only measured at the baseline timepoint
+               
+               
+                  http://qudt.org/schema/qudt/hasUnit
+                  http://qudt.org/vocab/unit/NUM
+               
+            
+            
+               HealthyAvg
+               HealthyAvg
+               Average of healthy baseline PAM readings taken 2025-03-24
+               float
+               
+                  
+                     
+                        number
+                     
+                     
+                        real
+                     
+                  
+               
+               
+                  http://qudt.org/schema/qudt/hasUnit
+                  http://qudt.org/vocab/unit/NUM
+               
+            
+            
+               BleachedAvg
+               BleachedAvg
+               Average of post-bleaching PAM readings taken 2025-03-30
+               float
+               
+                  
+                     
+                        number
+                     
+                     
+                        real
+                     
+                  
+               
+               
+                  NA
+                  Not applicable as source colonies were only measured at the baseline timepoint
+               
+               
+                  http://qudt.org/schema/qudt/hasUnit
+                  http://qudt.org/vocab/unit/NUM
+               
+            
+         
+         no
+         38
+      
+      
+         Egg Masses
+         Counts of eggs in egg masses laid by captive nudibranchs
+         
+            EggMassMeasurements.csv
+            633
+            431ffc4f15d9c73f094fefa0d490a490
+            
+               
+                  1
+                  \r\n
+                  column
+                  
+                     ,
+                     "
+                  
+               
+            
+            
+               
+                  https://pasta.lternet.edu/package/data/eml/knb-lter-mcr/2018/1/c28169319e5809c734161ff0e03f5ed8
+               
+            
+         
+         
+            
+               Replicate
+               Replicate
+               Replicate designator with a size indicator for the egg mass (L for Large, S for Small)
+               string
+               
+                  
+                     
+                        
+                           text
+                        
+                     
+                  
+               
+            
+            
+               SizeClass
+               SizeClass
+               Size class (>6 mm is Large, <=6 mm is Small)
+               string
+               
+                  
+                     
+                        
+                           
+                              Large
+                              Large egg mass
+                           
+                           
+                              Small
+                              Small egg mass
+                           
+                        
+                     
+                  
+               
+            
+            
+               Diameter_mm
+               Diameter_mm
+               Flattened egg mass diameter in mm
+               float
+               
+                  
+                     
+                        millimeter
+                     
+                     
+                        real
+                     
+                  
+               
+               
+                  http://qudt.org/schema/qudt/hasUnit
+                  http://qudt.org/vocab/unit/MilliM
+               
+            
+            
+               HandCountEggs
+               HandCountEggs
+               Initial count of eggs while actively observing under a scope in the field
+               float
+               
+                  
+                     
+                        number
+                     
+                     
+                        real
+                     
+                  
+               
+               
+                  NA
+                  Not available as these masses were not counted in the field, only photographed
+               
+               
+                  http://qudt.org/schema/qudt/hasUnit
+                  http://qudt.org/vocab/unit/NUM
+               
+            
+            
+               ImageCountEggs
+               ImageCountEggs
+               Count of eggs from a static photograph analyzed by hand in ImageJ
+               float
+               
+                  
+                     
+                        number
+                     
+                     
+                        real
+                     
+                  
+               
+               
+                  NA
+                  Not available as these masses were not clearly photographed, only counted in the field
+               
+               
+                  http://qudt.org/schema/qudt/hasUnit
+                  http://qudt.org/vocab/unit/NUM
+               
+            
+            
+               FinalCount
+               FinalCount
+               Count used in statistical analysis (defaults to image-based count where available)
+               integer
+               
+                  
+                     
+                        number
+                     
+                     
+                        integer
+                     
+                  
+               
+               
+                  http://qudt.org/schema/qudt/hasUnit
+                  http://qudt.org/vocab/unit/NUM
+               
+            
+         
+         no
+         22
+      
+      
+         Nudibranch Damage to Corals
+         PAM photosynthesis readings for baseline, damaged, and “healthy” tissues of coral fragments exposed to nudibranchs.
+         
+            NudibranchFeedingEffectsPAMReadings.csv
+            2720
+            58a8fd6185e22e354b9e420291b71167
+            
+               
+                  1
+                  \r\n
+                  column
+                  
+                     ,
+                     "
+                  
+               
+            
+            
+               
+                  https://pasta.lternet.edu/package/data/eml/knb-lter-mcr/2018/1/4834ee3dc1ffcbc63b574be27cacf3a7
+               
+            
+         
+         
+            
+               Coral
+               Coral
+               Identifies the nudibranch and whether this was their first, second, or third coral fragment; each fragment has a unique ID
+               string
+               
+                  
+                     
+                        
+                           text
+                        
+                     
+                  
+               
+               
+                  http://qudt.org/schema/qudt/hasUnit
+                  http://qudt.org/vocab/unit/NUM
+               
+            
+            
+               Slug
+               Slug
+               Individual nudibranch (some individuals were offered multiple fragments consecutively)
+               string
+               
+                  
+                     
+                        
+                           text
+                        
+                     
+                  
+               
+               
+                  http://qudt.org/schema/qudt/hasUnit
+                  http://qudt.org/vocab/unit/NUM
+               
+            
+            
+               Baseline1
+               Baseline1
+               First PAM reading of effective quantum yield on the coral’s first day with the nudibranch (baseline)
+               integer
+               
+                  
+                     
+                        number
+                     
+                     
+                        integer
+                     
+                  
+               
+               
+                  http://qudt.org/schema/qudt/hasUnit
+                  http://qudt.org/vocab/unit/NUM
+               
+            
+            
+               Baseline2
+               Baseline2
+               Second PAM reading of effective quantum yield on the coral’s first day with the nudibranch (baseline)
+               integer
+               
+                  
+                     
+                        number
+                     
+                     
+                        integer
+                     
+                  
+               
+               
+                  http://qudt.org/schema/qudt/hasUnit
+                  http://qudt.org/vocab/unit/NUM
+               
+            
+            
+               Baseline3
+               Baseline3
+               Third PAM reading of effective quantum yield on the coral’s first day with the nudibranch (baseline)
+               integer
+               
+                  
+                     
+                        number
+                     
+                     
+                        integer
+                     
+                  
+               
+               
+                  http://qudt.org/schema/qudt/hasUnit
+                  http://qudt.org/vocab/unit/NUM
+               
+            
+            
+               HealthyPost1
+               HealthyPost1
+               First PAM reading of effective quantum yield over apparently healthy/undamaged tissue when the coral was removed from the nudibranch
+               float
+               
+                  
+                     
+                        number
+                     
+                     
+                        real
+                     
+                  
+               
+               
+                  NA
+                  No post-exposure “healthy” measurement because the coral bleached
+               
+               
+                  http://qudt.org/schema/qudt/hasUnit
+                  http://qudt.org/vocab/unit/NUM
+               
+            
+            
+               HealthyPost2
+               HealthyPost2
+               Second PAM reading of effective quantum yield over apparently healthy/undamaged tissue when the coral was removed from the nudibranch
+               float
+               
+                  
+                     
+                        number
+                     
+                     
+                        real
+                     
+                  
+               
+               
+                  NA
+                  No post-exposure “healthy” measurement because the coral bleached
+               
+               
+                  http://qudt.org/schema/qudt/hasUnit
+                  http://qudt.org/vocab/unit/NUM
+               
+            
+            
+               HealthyPost3
+               HealthyPost3
+               Third PAM reading of effective quantum yield over apparently healthy/undamaged tissue when the coral was removed from the nudibranch
+               float
+               
+                  
+                     
+                        number
+                     
+                     
+                        real
+                     
+                  
+               
+               
+                  NA
+                  No post-exposure “healthy” measurement because the coral bleached
+               
+               
+                  http://qudt.org/schema/qudt/hasUnit
+                  http://qudt.org/vocab/unit/NUM
+               
+            
+            
+               DamagedPost1
+               DamagedPost1
+               First PAM reading of effective quantum yield over visibly damaged tissue when the coral was removed from the nudibranch
+               integer
+               
+                  
+                     
+                        number
+                     
+                     
+                        integer
+                     
+                  
+               
+               
+                  http://qudt.org/schema/qudt/hasUnit
+                  http://qudt.org/vocab/unit/NUM
+               
+            
+            
+               DamagedPost2
+               DamagedPost2
+               Second PAM reading of effective quantum yield over visibly damaged tissue when the coral was removed from the nudibranch
+               integer
+               
+                  
+                     
+                        number
+                     
+                     
+                        integer
+                     
+                  
+               
+               
+                  http://qudt.org/schema/qudt/hasUnit
+                  http://qudt.org/vocab/unit/NUM
+               
+            
+            
+               DamagedPost3
+               DamagedPost3
+               Third PAM reading of effective quantum yield over visibly damaged tissue when the coral was removed from the nudibranch
+               integer
+               
+                  
+                     
+                        number
+                     
+                     
+                        integer
+                     
+                  
+               
+               
+                  http://qudt.org/schema/qudt/hasUnit
+                  http://qudt.org/vocab/unit/NUM
+               
+            
+            
+               BaselineDate_5PM
+               BaselineDate_5PM
+               Date the coral was added and baseline measurements were taken
+               dateTime
+               
+                  
+                     YYYY-MM-DD
+                  
+               
+            
+            
+               DamagedDate_5PM
+               DamagedDate_5PM
+               Date the coral was removed and post-exposure measurements were taken
+               dateTime
+               
+                  
+                     YYYY-MM-DD
+                  
+               
+            
+            
+               Notes
+               Notes
+               Additional notes
+               string
+               
+                  
+                     
+                        
+                           text
+                        
+                     
+                  
+               
+               
+                  NA
+                  No notes
+               
+            
+         
+         no
+         27
+      
+      
+         Field Surveys for Nudibranchs
+         Survey data for Porites rus and Porites lobata corals in the field, including the presence of Tenellia lugubris nudibranchs, eggs, and other invertebrates
+         
+            PoritesFieldSurveys2025.csv
+            10489
+            184e37d5abe3dd58f8d0c9cbaae92e75
+            
+               
+                  1
+                  \r\n
+                  column
+                  
+                     ,
+                     "
+                  
+               
+            
+            
+               
+                  https://pasta.lternet.edu/package/data/eml/knb-lter-mcr/2018/1/4f817ac37f6f1ad787642a55e8e23213
+               
+            
+         
+         
+            
+               Species
+               Species
+               Coral species, either Porites rus (P_rus) or Porites lobata (P_lobata)
+               string
+               
+                  
+                     
+                        
+                           
+                              P_lobata
+                              Porites lobata
+                           
+                           
+                              P_rus
+                              Porites rus
+                           
+                        
+                     
+                  
+               
+            
+            
+               Replicate
+               Replicate
+               Replicate coral colony (within each species)
+               string
+               
+                  
+                     
+                        
+                           text
+                        
+                     
+                  
+               
+            
+            
+               Colony
+               Colony
+               Unique designator including both a species abbreviation and replicate number
+               string
+               
+                  
+                     
+                        
+                           text
+                        
+                     
+                  
+               
+            
+            
+               Date
+               Date
+               Survey date
+               dateTime
+               
+                  
+                     YYYY-MM-DD
+                  
+               
+            
+            
+               LargeTenellia
+               LargeTenellia
+               Indicates if there were one or more large (>8 mm) nudibranchs on the coral (1=yes, 0=no)
+               string
+               
+                  
+                     
+                        
+                           
+                              0
+                              No
+                           
+                           
+                              1
+                              Yes
+                           
+                        
+                     
+                  
+               
+            
+            
+               MediumTenellia
+               MediumTenellia
+               Indicates if there were one or more medium (4-8 mm) nudibranchs on the coral (1=yes, 0=no)
+               string
+               
+                  
+                     
+                        
+                           
+                              0
+                              No
+                           
+                           
+                              1
+                              Yes
+                           
+                        
+                     
+                  
+               
+            
+            
+               SmallTenellia
+               SmallTenellia
+               Indicates if there were one or more small (<4 mm) nudibranchs on the coral (1=yes, 0=no)
+               string
+               
+                  
+                     
+                        
+                           
+                              0
+                              No
+                           
+                           
+                              1
+                              Yes
+                           
+                        
+                     
+                  
+               
+            
+            
+               LargeEggs
+               LargeEggs
+               Indicates if there were one or more large (>6 mm) egg masses on the coral (1=yes, 0=no)
+               float
+               
+                  
+                     
+                        number
+                     
+                     
+                        real
+                     
+                  
+               
+               
+                  http://qudt.org/schema/qudt/hasUnit
+                  http://qudt.org/vocab/unit/NUM
+               
+            
+            
+               SmallEggs
+               SmallEggs
+               Indicates if there were one or more small (<=6 mm) egg masses on the coral (1=yes, 0=no)
+               integer
+               
+                  
+                     
+                        number
+                     
+                     
+                        integer
+                     
+                  
+               
+               
+                  http://qudt.org/schema/qudt/hasUnit
+                  http://qudt.org/vocab/unit/NUM
+               
+            
+            
+               TenelliaBinary
+               TenelliaBinary
+               Indicates if there was at least one nudibranch of any size (1=yes, 0=no)
+               string
+               
+                  
+                     
+                        
+                           
+                              0
+                              No
+                           
+                           
+                              1
+                              Yes
+                           
+                        
+                     
+                  
+               
+            
+            
+               EggsBinary
+               EggsBinary
+               Indicates if there was at least one egg mass of any size (1=yes, 0=no)
+               string
+               
+                  
+                     
+                        
+                           
+                              0
+                              No
+                           
+                           
+                              1
+                              Yes
+                           
+                        
+                     
+                  
+               
+            
+            
+               CorallivoreSnailsBinary
+               CorallivoreSnailsBinary
+               Indicates if there was at least one corallivorous snail (1=yes, 0=no)
+               string
+               
+                  
+                     
+                        
+                           
+                              0
+                              No
+                           
+                           
+                              1
+                              Yes
+                           
+                        
+                     
+                  
+               
+            
+            
+               OtherSnailsBinary
+               OtherSnailsBinary
+               Indicates if there was at least one non-corallivorous snail (1=yes, 0=no)
+               string
+               
+                  
+                     
+                        
+                           
+                              0
+                              No
+                           
+                           
+                              1
+                              Yes
+                           
+                        
+                     
+                  
+               
+            
+            
+               CrustaceansBinary
+               CrustaceansBinary
+               Indicates if there was at least one crustacean (1=yes, 0=no)
+               string
+               
+                  
+                     
+                        
+                           
+                              0
+                              No
+                           
+                           
+                              1
+                              Yes
+                           
+                        
+                     
+                  
+               
+            
+            
+               OtherAnimals
+               OtherAnimals
+               Any other animals observed on the coral
+               string
+               
+                  
+                     
+                        
+                           text
+                        
+                     
+                  
+               
+               
+                  NA
+                  No animals on the coral not accounted for by an existing category
+               
+            
+         
+         no
+         200
+      
+      
+         Egg Laying on Corals
+         Eggs laid by nudibranchs kept with coral fragements in the water table tracked over multiple days
+         
+            SlugEggsPositioningCorals.csv
+            2122
+            f05d2d509a77c215910a1e420f43421c
+            
+               
+                  1
+                  \r\n
+                  column
+                  
+                     ,
+                     "
+                  
+               
+            
+            
+               
+                  https://pasta.lternet.edu/package/data/eml/knb-lter-mcr/2018/1/1a7b9364670b11abc1d319e72f9b3868
+               
+            
+         
+         
+            
+               Collected
+               Collected
+               Collected
+               string
+               
+                  
+                     
+                        
+                           text
+                        
+                     
+                  
+               
+            
+            
+               StartDate
+               StartDate
+               StartDate
+               dateTime
+               
+                  
+                     YYYY-MM-DD
+                  
+               
+            
+            
+               Individual
+               Individual
+               Individual
+               string
+               
+                  
+                     
+                        
+                           text
+                        
+                     
+                  
+               
+            
+            
+               Box
+               Box
+               Box
+               string
+               
+                  
+                     
+                        
+                           text
+                        
+                     
+                  
+               
+            
+            
+               Size
+               Size
+               Nudibranch size class (>8 mm is Large, 4-8 mm is Medium, <=4 mm is Small)
+               string
+               
+                  
+                     
+                        
+                           
+                              Large
+                              Large
+                           
+                           
+                              Medium
+                              Medium
+                           
+                           
+                              Small
+                              Small
+                           
+                           
+                              Unknown
+                              Unknown
+                           
+                        
+                     
+                  
+               
+            
+            
+               TotalCoralFrags
+               TotalCoralFrags
+               Number of coral fragments that nudibranch ate over the whole experiment
+               float
+               
+                  
+                     
+                        number
+                     
+                     
+                        real
+                     
+                  
+               
+               
+                  http://qudt.org/schema/qudt/hasUnit
+                  http://qudt.org/vocab/unit/NUM
+               
+            
+            
+               EggsDay2
+               EggsDay2
+               New egg masses recorded on Day 2
+               float
+               
+                  
+                     
+                        number
+                     
+                     
+                        real
+                     
+                  
+               
+               
+                  NA
+                  No data due to death of the individual nudibranch or its removal from the experiment
+               
+               
+                  http://qudt.org/schema/qudt/hasUnit
+                  http://qudt.org/vocab/unit/NUM
+               
+            
+            
+               EggsDay3
+               EggsDay3
+               New egg masses recorded on Day 3
+               float
+               
+                  
+                     
+                        number
+                     
+                     
+                        real
+                     
+                  
+               
+               
+                  NA
+                  No data due to death of the individual nudibranch or its removal from the experiment
+               
+               
+                  http://qudt.org/schema/qudt/hasUnit
+                  http://qudt.org/vocab/unit/NUM
+               
+            
+            
+               EggsDay4
+               EggsDay4
+               New egg masses recorded on Day 4
+               float
+               
+                  
+                     
+                        number
+                     
+                     
+                        real
+                     
+                  
+               
+               
+                  NA
+                  No data due to death of the individual nudibranch or its removal from the experiment
+               
+               
+                  http://qudt.org/schema/qudt/hasUnit
+                  http://qudt.org/vocab/unit/NUM
+               
+            
+            
+               EggsDay5
+               EggsDay5
+               New egg masses recorded on Day 5
+               float
+               
+                  
+                     
+                        number
+                     
+                     
+                        real
+                     
+                  
+               
+               
+                  NA
+                  No data due to death of the individual nudibranch or its removal from the experiment
+               
+               
+                  http://qudt.org/schema/qudt/hasUnit
+                  http://qudt.org/vocab/unit/NUM
+               
+            
+            
+               EggsDay6
+               EggsDay6
+               New egg masses recorded on Day 6
+               float
+               
+                  
+                     
+                        number
+                     
+                     
+                        real
+                     
+                  
+               
+               
+                  NA
+                  No data due to death of the individual nudibranch or its removal from the experiment
+               
+               
+                  http://qudt.org/schema/qudt/hasUnit
+                  http://qudt.org/vocab/unit/NUM
+               
+            
+            
+               EggsDay7
+               EggsDay7
+               New egg masses recorded on Day 7
+               float
+               
+                  
+                     
+                        number
+                     
+                     
+                        real
+                     
+                  
+               
+               
+                  NA
+                  No data due to death of the individual nudibranch or its removal from the experiment
+               
+               
+                  http://qudt.org/schema/qudt/hasUnit
+                  http://qudt.org/vocab/unit/NUM
+               
+            
+            
+               EggsDay8
+               EggsDay8
+               New egg masses recorded on Day 8
+               float
+               
+                  
+                     
+                        number
+                     
+                     
+                        real
+                     
+                  
+               
+               
+                  NA
+                  No data due to death of the individual nudibranch or its removal from the experiment
+               
+               
+                  http://qudt.org/schema/qudt/hasUnit
+                  http://qudt.org/vocab/unit/NUM
+               
+            
+            
+               EggsDay9
+               EggsDay9
+               New egg masses recorded on Day 9
+               float
+               
+                  
+                     
+                        number
+                     
+                     
+                        real
+                     
+                  
+               
+               
+                  NA
+                  No data due to death of the individual nudibranch or its removal from the experiment
+               
+               
+                  http://qudt.org/schema/qudt/hasUnit
+                  http://qudt.org/vocab/unit/NUM
+               
+            
+            
+               EggsDay10
+               EggsDay10
+               New egg masses recorded on Day 10
+               float
+               
+                  
+                     
+                        number
+                     
+                     
+                        real
+                     
+                  
+               
+               
+                  NA
+                  No data due to death of the individual nudibranch or its removal from the experiment
+               
+               
+                  http://qudt.org/schema/qudt/hasUnit
+                  http://qudt.org/vocab/unit/NUM
+               
+            
+            
+               Died
+               Died
+               Death date (if applicable)
+               dateTime
+               
+                  
+                     YYYY-MM-DD
+                     
+                  
+               
+               
+                  NA
+                  No death date as the nudibranch was alive when monitoring ended
+               
+            
+            
+               TotalDays
+               TotalDays
+               Total days of monitoring for that individual
+               integer
+               
+                  
+                     
+                        number
+                     
+                     
+                        integer
+                     
+                  
+               
+               
+                  http://qudt.org/schema/qudt/hasUnit
+                  http://qudt.org/vocab/unit/NUM
+               
+            
+            
+               MaxDays
+               MaxDays
+               Maximum possible days for that individual (assuming no death)
+               integer
+               
+                  
+                     
+                        number
+                     
+                     
+                        integer
+                     
+                  
+               
+               
+                  http://qudt.org/schema/qudt/hasUnit
+                  http://qudt.org/vocab/unit/NUM
+               
+            
+            
+               Notes
+               Notes
+               Notes
+               string
+               
+                  
+                     
+                        
+                           text
+                        
+                     
+                  
+               
+               
+                  NA
+                  No notes
+               
+            
+         
+         no
+         26
+      
+      
+         Growth and Mortality of Juveniles
+         Start and end size from images and mortality for juveniles raised on one of four coral host types
+         
+            TenelliaGrowthData.csv
+            8821
+            0b352400e523c86c9647fc1561a24d2a
+            
+               
+                  1
+                  \r\n
+                  column
+                  
+                     ,
+                     "
+                  
+               
+            
+            
+               
+                  https://pasta.lternet.edu/package/data/eml/knb-lter-mcr/2018/1/a6eb6415097380e4f880e5cce494c51c
+               
+            
+         
+         
+            
+               Treatment
+               Treatment
+               Diet/host treatment (healthy Porites rus, healthy Porites lobata, bleached Porites rus, or healthy Acropora pulchra)
+               string
+               
+                  
+                     
+                        
+                           
+                              lobata_healthy
+                              Healthy Porites lobata
+                           
+                           
+                              pulchra_healthy
+                              Healthy Acropora pulchra
+                           
+                           
+                              rus_bleached
+                              Bleached Porites rus
+                           
+                           
+                              rus_healthy
+                              Healthy Porites rus
+                           
+                        
+                     
+                  
+               
+            
+            
+               Individual
+               Individual
+               Individual replicate number within each treatment
+               integer
+               
+                  
+                     
+                        number
+                     
+                     
+                        integer
+                     
+                  
+               
+               
+                  http://qudt.org/schema/qudt/hasUnit
+                  http://qudt.org/vocab/unit/NUM
+               
+            
+            
+               ID
+               ID
+               Unique identifier for an individual nudibranch across all treatments
+               string
+               
+                  
+                     
+                        
+                           text
+                        
+                     
+                  
+               
+               
+                  http://qudt.org/schema/qudt/hasUnit
+                  http://qudt.org/vocab/unit/NUM
+               
+            
+            
+               Start_Date
+               Start_Date
+               Start date
+               dateTime
+               
+                  
+                     DD-MM-YYYY
+                     
+                  
+               
+            
+            
+               End_Date
+               End_Date
+               End date
+               dateTime
+               
+                  
+                     DD-MM-YYYY
+                     
+                  
+               
+            
+            
+               Duration_days
+               Duration_days
+               Duration of the experiment (6 days for all individuals)
+               string
+               
+                  
+                     
+                        
+                           
+                              6
+                              6 days
+                           
+                        
+                     
+                  
+               
+            
+            
+               Mortality
+               Mortality
+               Mortality (1= died, 0 = survived)
+               string
+               
+                  
+                     
+                        
+                           
+                              0
+                              survived
+                           
+                           
+                              1
+                              died
+                           
+                        
+                     
+                  
+               
+            
+            
+               Start_Length_mm
+               Start_Length_mm
+               Initial length in mm
+               float
+               
+                  
+                     
+                        millimeter
+                     
+                     
+                        real
+                     
+                  
+               
+               
+                  http://qudt.org/schema/qudt/hasUnit
+                  http://qudt.org/vocab/unit/MilliM
+               
+            
+            
+               Start_Area_sqmm
+               Start_Area_sqmm
+               Initial area in square mm (this is less accurate than length)
+               float
+               
+                  
+                     
+                        millimeterSquared
+                     
+                     
+                        real
+                     
+                  
+               
+               
+                  http://qudt.org/schema/qudt/hasUnit
+                  http://qudt.org/vocab/unit/MilliM2
+               
+            
+            
+               Start_Image_Used
+               Start_Image_Used
+               Image used for initial measurements in ImageJ
+               string
+               
+                  
+                     
+                        
+                           text
+                        
+                     
+                  
+               
+               
+                  http://qudt.org/schema/qudt/hasUnit
+                  http://qudt.org/vocab/unit/NUM
+               
+            
+            
+               Total_Start_Images
+               Total_Start_Images
+               Total number of available images for initial measurements (only the one we used is included with this dataset)
+               integer
+               
+                  
+                     
+                        number
+                     
+                     
+                        integer
+                     
+                  
+               
+               
+                  http://qudt.org/schema/qudt/hasUnit
+                  http://qudt.org/vocab/unit/NUM
+               
+            
+            
+               End_Length_mm
+               End_Length_mm
+               Final length in mm
+               float
+               
+                  
+                     
+                        millimeter
+                     
+                     
+                        real
+                     
+                  
+               
+               
+                  NA
+                  No final measurements due to death
+               
+               
+                  http://qudt.org/schema/qudt/hasUnit
+                  http://qudt.org/vocab/unit/MilliM
+               
+            
+            
+               End_Area_sqmm
+               End_Area_sqmm
+               Final area in square mm (this is less accurate than length)
+               float
+               
+                  
+                     
+                        millimeterSquared
+                     
+                     
+                        real
+                     
+                  
+               
+               
+                  NA
+                  No final measurements due to death
+               
+               
+                  http://qudt.org/schema/qudt/hasUnit
+                  http://qudt.org/vocab/unit/MilliM2
+               
+            
+            
+               End_Image_Used
+               End_Image_Used
+               Image used for final measurements in ImageJ
+               string
+               
+                  
+                     
+                        
+                           text
+                        
+                     
+                  
+               
+               
+                  NA
+                  No final image due to death
+               
+               
+                  http://qudt.org/schema/qudt/hasUnit
+                  http://qudt.org/vocab/unit/NUM
+               
+            
+            
+               Total_End_Images
+               Total_End_Images
+               Total number of available images for final measurements (only the one we used is included with this dataset)
+               integer
+               
+                  
+                     
+                        number
+                     
+                     
+                        integer
+                     
+                  
+               
+               
+                  http://qudt.org/schema/qudt/hasUnit
+                  http://qudt.org/vocab/unit/NUM
+               
+            
+            
+               Notes
+               Notes
+               Notes
+               string
+               
+                  
+                     
+                        
+                           text
+                        
+                     
+                  
+               
+               
+                  NA
+                  No notes
+               
+            
+         
+         no
+         80
+      
+      
+         Bleaching Flume Assay
+         Nudibranch position every 30 s for individuals offered a choice between bleached and healthy Porites rus cues in a flume
+         
+            TenelliaNightBleachingFlumeAssays.csv
+            4842
+            d529f908fc9095c4dd43872c3bc33cd1
+            
+               
+                  1
+                  \r\n
+                  column
+                  
+                     ,
+                     "
+                  
+               
+            
+            
+               
+                  https://pasta.lternet.edu/package/data/eml/knb-lter-mcr/2018/1/e727c15f445250f345ded18f2d1b53cb
+               
+            
+         
+         
+            
+               Date
+               Date
+               Date of flume assay
+               dateTime
+               
+                  
+                     YYYY-MM-DD
+                     
+                  
+               
+            
+            
+               Start
+               Start
+               Start time (all assays were performed at night)
+               string
+               
+                  
+                     
+                        
+                           text
+                        
+                     
+                  
+               
+               
+                  http://qudt.org/schema/qudt/hasUnit
+                  http://qudt.org/vocab/unit/NUM
+               
+            
+            
+               Species
+               Species
+               Species (Tenellia lugubris for all)
+               string
+               
+                  
+                     
+                        
+                           
+                              Tenellia
+                              Tenellia lugubris
+                           
+                        
+                     
+                  
+               
+            
+            
+               Individual
+               Individual
+               Individual nudibranch
+               integer
+               
+                  
+                     
+                        number
+                     
+                     
+                        integer
+                     
+                  
+               
+               
+                  http://qudt.org/schema/qudt/hasUnit
+                  http://qudt.org/vocab/unit/NUM
+               
+            
+            
+               UID
+               UID
+               Unique identifier for an individual nudibranch across all assays
+               string
+               
+                  
+                     
+                        
+                           text
+                        
+                     
+                  
+               
+               
+                  http://qudt.org/schema/qudt/hasUnit
+                  http://qudt.org/vocab/unit/NUM
+               
+            
+            
+               Flume
+               Flume
+               Indicates which of two identical flumes this individual was run in
+               string
+               
+                  
+                     
+                        
+                           
+                              1
+                              Flume 1
+                           
+                           
+                              2
+                              Flume 2
+                           
+                        
+                     
+                  
+               
+            
+            
+               Side
+               Side
+               Indicates which side of the flume the bleached coral cue was on (1 = Left, 2 = Right)
+               string
+               
+                  
+                     
+                        
+                           
+                              1
+                              Left
+                           
+                           
+                              2
+                              Right
+                           
+                        
+                     
+                  
+               
+            
+            
+               30
+               30
+               Nudibranch positioning (T = bleached, C = healthy, M = middle, AKA no choice) in the flume after 30 s
+               string
+               
+                  
+                     
+                        
+                           
+                              C
+                              Healthy
+                           
+                           
+                              M
+                              Middle
+                           
+                           
+                              T
+                              Bleached
+                           
+                        
+                     
+                  
+               
+            
+            
+               60
+               60
+               Nudibranch positioning (T = bleached, C = healthy, M = middle, AKA no choice) in the flume after 60 s
+               string
+               
+                  
+                     
+                        
+                           
+                              C
+                              Healthy
+                           
+                           
+                              M
+                              Middle
+                           
+                           
+                              T
+                              Bleached
+                           
+                        
+                     
+                  
+               
+            
+            
+               90
+               90
+               Nudibranch positioning (T = bleached, C = healthy, M = middle, AKA no choice) in the flume after 90 s
+               string
+               
+                  
+                     
+                        
+                           
+                              C
+                              Healthy
+                           
+                           
+                              M
+                              Middle
+                           
+                           
+                              T
+                              Bleached
+                           
+                        
+                     
+                  
+               
+            
+            
+               120
+               120
+               Nudibranch positioning (T = bleached, C = healthy, M = middle, AKA no choice) in the flume after 120 s
+               string
+               
+                  
+                     
+                        
+                           
+                              C
+                              Healthy
+                           
+                           
+                              M
+                              Middle
+                           
+                           
+                              T
+                              Bleached
+                           
+                        
+                     
+                  
+               
+            
+            
+               150
+               150
+               Nudibranch positioning (T = bleached, C = healthy, M = middle, AKA no choice) in the flume after 150 s
+               string
+               
+                  
+                     
+                        
+                           
+                              C
+                              Healthy
+                           
+                           
+                              M
+                              Middle
+                           
+                           
+                              T
+                              Bleached
+                           
+                        
+                     
+                  
+               
+            
+            
+               180
+               180
+               Nudibranch positioning (T = bleached, C = healthy, M = middle, AKA no choice) in the flume after 180 s
+               string
+               
+                  
+                     
+                        
+                           
+                              C
+                              Healthy
+                           
+                           
+                              M
+                              Middle
+                           
+                           
+                              T
+                              Bleached
+                           
+                        
+                     
+                  
+               
+            
+            
+               210
+               210
+               Nudibranch positioning (T = bleached, C = healthy, M = middle, AKA no choice) in the flume after 210 s
+               string
+               
+                  
+                     
+                        
+                           
+                              C
+                              Healthy
+                           
+                           
+                              M
+                              Middle
+                           
+                           
+                              T
+                              Bleached
+                           
+                        
+                     
+                  
+               
+            
+            
+               240
+               240
+               Nudibranch positioning (T = bleached, C = healthy, M = middle, AKA no choice) in the flume after 240 s
+               string
+               
+                  
+                     
+                        
+                           
+                              C
+                              Healthy
+                           
+                           
+                              M
+                              Middle
+                           
+                           
+                              T
+                              Bleached
+                           
+                        
+                     
+                  
+               
+            
+            
+               270
+               270
+               Nudibranch positioning (T = bleached, C = healthy, M = middle, AKA no choice) in the flume after 270 s
+               string
+               
+                  
+                     
+                        
+                           
+                              C
+                              Healthy
+                           
+                           
+                              M
+                              Middle
+                           
+                           
+                              T
+                              Bleached
+                           
+                        
+                     
+                  
+               
+            
+            
+               300
+               300
+               Nudibranch positioning (T = bleached, C = healthy, M = middle, AKA no choice) in the flume after 300 s
+               string
+               
+                  
+                     
+                        
+                           
+                              C
+                              Healthy
+                           
+                           
+                              M
+                              Middle
+                           
+                           
+                              T
+                              Bleached
+                           
+                        
+                     
+                  
+               
+            
+            
+               330
+               330
+               Nudibranch positioning (T = bleached, C = healthy, M = middle, AKA no choice) in the flume after 330 s
+               string
+               
+                  
+                     
+                        
+                           
+                              C
+                              Healthy
+                           
+                           
+                              M
+                              Middle
+                           
+                           
+                              T
+                              Bleached
+                           
+                        
+                     
+                  
+               
+            
+            
+               360
+               360
+               Nudibranch positioning (T = bleached, C = healthy, M = middle, AKA no choice) in the flume after 360 s
+               string
+               
+                  
+                     
+                        
+                           
+                              C
+                              Healthy
+                           
+                           
+                              M
+                              Middle
+                           
+                           
+                              T
+                              Bleached
+                           
+                        
+                     
+                  
+               
+            
+            
+               390
+               390
+               Nudibranch positioning (T = bleached, C = healthy, M = middle, AKA no choice) in the flume after 390 s
+               string
+               
+                  
+                     
+                        
+                           
+                              C
+                              Healthy
+                           
+                           
+                              M
+                              Middle
+                           
+                           
+                              T
+                              Bleached
+                           
+                        
+                     
+                  
+               
+            
+            
+               420
+               420
+               Nudibranch positioning (T = bleached, C = healthy, M = middle, AKA no choice) in the flume after 420 s
+               string
+               
+                  
+                     
+                        
+                           
+                              C
+                              Healthy
+                           
+                           
+                              M
+                              Middle
+                           
+                           
+                              T
+                              Bleached
+                           
+                        
+                     
+                  
+               
+            
+            
+               450
+               450
+               Nudibranch positioning (T = bleached, C = healthy, M = middle, AKA no choice) in the flume after 450 s
+               string
+               
+                  
+                     
+                        
+                           
+                              C
+                              Healthy
+                           
+                           
+                              M
+                              Middle
+                           
+                           
+                              T
+                              Bleached
+                           
+                        
+                     
+                  
+               
+            
+            
+               480
+               480
+               Nudibranch positioning (T = bleached, C = healthy, M = middle, AKA no choice) in the flume after 480 s
+               string
+               
+                  
+                     
+                        
+                           
+                              C
+                              Healthy
+                           
+                           
+                              M
+                              Middle
+                           
+                           
+                              T
+                              Bleached
+                           
+                        
+                     
+                  
+               
+            
+            
+               510
+               510
+               Nudibranch positioning (T = bleached, C = healthy, M = middle, AKA no choice) in the flume after 510 s
+               string
+               
+                  
+                     
+                        
+                           
+                              C
+                              Healthy
+                           
+                           
+                              M
+                              Middle
+                           
+                           
+                              T
+                              Bleached
+                           
+                        
+                     
+                  
+               
+            
+            
+               540
+               540
+               Nudibranch positioning (T = bleached, C = healthy, M = middle, AKA no choice) in the flume after 540 s
+               string
+               
+                  
+                     
+                        
+                           
+                              C
+                              Healthy
+                           
+                           
+                              M
+                              Middle
+                           
+                           
+                              T
+                              Bleached
+                           
+                        
+                     
+                  
+               
+            
+            
+               570
+               570
+               Nudibranch positioning (T = bleached, C = healthy, M = middle, AKA no choice) in the flume after 570 s
+               string
+               
+                  
+                     
+                        
+                           
+                              C
+                              Healthy
+                           
+                           
+                              M
+                              Middle
+                           
+                           
+                              T
+                              Bleached
+                           
+                        
+                     
+                  
+               
+            
+            
+               600
+               600
+               Nudibranch positioning (T = bleached, C = healthy, M = middle, AKA no choice) in the flume after 600 s
+               string
+               
+                  
+                     
+                        
+                           
+                              C
+                              Healthy
+                           
+                           
+                              M
+                              Middle
+                           
+                           
+                              T
+                              Bleached
+                           
+                        
+                     
+                  
+               
+            
+            
+               630
+               630
+               Nudibranch positioning (T = bleached, C = healthy, M = middle, AKA no choice) in the flume after 630 s
+               string
+               
+                  
+                     
+                        
+                           
+                              C
+                              Healthy
+                           
+                           
+                              M
+                              Middle
+                           
+                           
+                              T
+                              Bleached
+                           
+                        
+                     
+                  
+               
+            
+            
+               660
+               660
+               Nudibranch positioning (T = bleached, C = healthy, M = middle, AKA no choice) in the flume after 660 s
+               string
+               
+                  
+                     
+                        
+                           
+                              C
+                              Healthy
+                           
+                           
+                              M
+                              Middle
+                           
+                           
+                              T
+                              Bleached
+                           
+                        
+                     
+                  
+               
+            
+            
+               690
+               690
+               Nudibranch positioning (T = bleached, C = healthy, M = middle, AKA no choice) in the flume after 690 s
+               string
+               
+                  
+                     
+                        
+                           
+                              C
+                              Healthy
+                           
+                           
+                              M
+                              Middle
+                           
+                           
+                              T
+                              Bleached
+                           
+                        
+                     
+                  
+               
+            
+            
+               720
+               720
+               Nudibranch positioning (T = bleached, C = healthy, M = middle, AKA no choice) in the flume after 720 s
+               string
+               
+                  
+                     
+                        
+                           
+                              C
+                              Healthy
+                           
+                           
+                              M
+                              Middle
+                           
+                           
+                              T
+                              Bleached
+                           
+                        
+                     
+                  
+               
+            
+            
+               750
+               750
+               Nudibranch positioning (T = bleached, C = healthy, M = middle, AKA no choice) in the flume after 750 s
+               string
+               
+                  
+                     
+                        
+                           
+                              C
+                              Healthy
+                           
+                           
+                              M
+                              Middle
+                           
+                           
+                              T
+                              Bleached
+                           
+                        
+                     
+                  
+               
+            
+            
+               780
+               780
+               Nudibranch positioning (T = bleached, C = healthy, M = middle, AKA no choice) in the flume after 780 s
+               string
+               
+                  
+                     
+                        
+                           
+                              C
+                              Healthy
+                           
+                           
+                              M
+                              Middle
+                           
+                           
+                              T
+                              Bleached
+                           
+                        
+                     
+                  
+               
+            
+            
+               810
+               810
+               Nudibranch positioning (T = bleached, C = healthy, M = middle, AKA no choice) in the flume after 810 s
+               string
+               
+                  
+                     
+                        
+                           
+                              C
+                              Healthy
+                           
+                           
+                              M
+                              Middle
+                           
+                           
+                              T
+                              Bleached
+                           
+                        
+                     
+                  
+               
+            
+            
+               840
+               840
+               Nudibranch positioning (T = bleached, C = healthy, M = middle, AKA no choice) in the flume after 840 s
+               string
+               
+                  
+                     
+                        
+                           
+                              C
+                              Healthy
+                           
+                           
+                              M
+                              Middle
+                           
+                           
+                              T
+                              Bleached
+                           
+                        
+                     
+                  
+               
+            
+            
+               870
+               870
+               Nudibranch positioning (T = bleached, C = healthy, M = middle, AKA no choice) in the flume after 870 s
+               string
+               
+                  
+                     
+                        
+                           
+                              C
+                              Healthy
+                           
+                           
+                              M
+                              Middle
+                           
+                           
+                              T
+                              Bleached
+                           
+                        
+                     
+                  
+               
+            
+            
+               900
+               900
+               Nudibranch positioning (T = bleached, C = healthy, M = middle, AKA no choice) in the flume after 900 s
+               string
+               
+                  
+                     
+                        
+                           
+                              C
+                              Healthy
+                           
+                           
+                              M
+                              Middle
+                           
+                           
+                              T
+                              Bleached
+                           
+                        
+                     
+                  
+               
+            
+            
+               TotalCueBoth
+               TotalCueBoth
+               Timepoints (30s intervals) spent in the bleached coral cue over both trials for that individual
+               integer
+               
+                  
+                     
+                        number
+                     
+                     
+                        integer
+                     
+                  
+               
+               
+                  http://qudt.org/schema/qudt/hasUnit
+                  http://qudt.org/vocab/unit/NUM
+               
+            
+            
+               PercentCueBoth
+               PercentCueBoth
+               Percent of total time spent in the bleached coral cue over both trials for that individual
+               float
+               
+                  
+                     
+                        percent
+                     
+                     
+                        real
+                     
+                  
+               
+               
+                  http://qudt.org/schema/qudt/hasUnit
+                  http://qudt.org/vocab/unit/PERCENT
+               
+            
+            
+               PercentCueAdj
+               PercentCueAdj
+               Percent time spent in the bleached coral cue over both trials with timepoints spent in the middle (no choice) removed
+               float
+               
+                  
+                     
+                        percent
+                     
+                     
+                        real
+                     
+                  
+               
+               
+                  http://qudt.org/schema/qudt/hasUnit
+                  http://qudt.org/vocab/unit/PERCENT
+               
+            
+            
+               TotalMid
+               TotalMid
+               Timepoints (30s intervals) spent in the middle (no choice) over both trials for that individual
+               integer
+               
+                  
+                     
+                        number
+                     
+                     
+                        integer
+                     
+                  
+               
+               
+                  http://qudt.org/schema/qudt/hasUnit
+                  http://qudt.org/vocab/unit/NUM
+               
+            
+         
+         no
+         40
+      
+      
+         Porites Flume Assay
+         Nudibranch position every 30 s for individuals offered a choice between healthy Porites rus cues and unconditioned seawater in a flume
+         
+            TenelliaNightPoritesFlumeAssays.csv
+            4931
+            1f428b2ef1dd1ad3ab31fb504689036c
+            
+               
+                  1
+                  \r\n
+                  column
+                  
+                     ,
+                     "
+                  
+               
+            
+            
+               
+                  https://pasta.lternet.edu/package/data/eml/knb-lter-mcr/2018/1/31982e121de74d6089e80a3ba4f9e9f7
+               
+            
+         
+         
+            
+               Date
+               Date
+               Date of flume assay
+               dateTime
+               
+                  
+                     DD-MM-YYYY
+                     
+                  
+               
+            
+            
+               Start
+               Start
+               Start time (all assays were performed at night)
+               string
+               
+                  
+                     
+                        
+                           text
+                        
+                     
+                  
+               
+            
+            
+               Species
+               Species
+               Species (Tenellia lugubris for all)
+               string
+               
+                  
+                     
+                        
+                           
+                              Tenellia
+                              Tenellia lugubris
+                           
+                        
+                     
+                  
+               
+            
+            
+               Individual
+               Individual
+               Individual nudibranch
+               integer
+               
+                  
+                     
+                        number
+                     
+                     
+                        integer
+                     
+                  
+               
+               
+                  http://qudt.org/schema/qudt/hasUnit
+                  http://qudt.org/vocab/unit/NUM
+               
+            
+            
+               UID
+               UID
+               Unique identifier for an individual nudibranch across all assays
+               string
+               
+                  
+                     
+                        
+                           text
+                        
+                     
+                  
+               
+               
+                  http://qudt.org/schema/qudt/hasUnit
+                  http://qudt.org/vocab/unit/NUM
+               
+            
+            
+               Flume
+               Flume
+               Indicates which of two identical flumes this individual was run in
+               string
+               
+                  
+                     
+                        
+                           
+                              1
+                              Run 1
+                           
+                           
+                              2
+                              Run 2
+                           
+                        
+                     
+                  
+               
+            
+            
+               Side
+               Side
+               Indicates which side of the flume the Porites rus coral cue was on (1 = Left, 2 = Right)
+               string
+               
+                  
+                     
+                        
+                           
+                              1
+                              Left
+                           
+                           
+                              2
+                              Right
+                           
+                        
+                     
+                  
+               
+            
+            
+               30
+               30
+               Nudibranch positioning (T = Porites rus, C = seawater control, M = middle, AKA no choice) in the flume after 30 s
+               string
+               
+                  
+                     
+                        
+                           
+                              C
+                              Seawater control
+                           
+                           
+                              M
+                              Middle
+                           
+                           
+                              T
+                              Porites rus
+                           
+                        
+                     
+                  
+               
+            
+            
+               60
+               60
+               Nudibranch positioning (T = Porites rus, C = seawater control, M = middle, AKA no choice) in the flume after 60 s
+               string
+               
+                  
+                     
+                        
+                           
+                              C
+                              Seawater control
+                           
+                           
+                              M
+                              Middle
+                           
+                           
+                              T
+                              Porites rus
+                           
+                        
+                     
+                  
+               
+            
+            
+               90
+               90
+               Nudibranch positioning (T = Porites rus, C = seawater control, M = middle, AKA no choice) in the flume after 90 s
+               string
+               
+                  
+                     
+                        
+                           
+                              C
+                              Seawater control
+                           
+                           
+                              M
+                              Middle
+                           
+                           
+                              T
+                              Porites rus
+                           
+                        
+                     
+                  
+               
+            
+            
+               120
+               120
+               Nudibranch positioning (T = Porites rus, C = seawater control, M = middle, AKA no choice) in the flume after 120 s
+               string
+               
+                  
+                     
+                        
+                           
+                              C
+                              Seawater control
+                           
+                           
+                              M
+                              Middle
+                           
+                           
+                              T
+                              Porites rus
+                           
+                        
+                     
+                  
+               
+            
+            
+               150
+               150
+               Nudibranch positioning (T = Porites rus, C = seawater control, M = middle, AKA no choice) in the flume after 150 s
+               string
+               
+                  
+                     
+                        
+                           
+                              C
+                              Seawater control
+                           
+                           
+                              M
+                              Middle
+                           
+                           
+                              T
+                              Porites rus
+                           
+                        
+                     
+                  
+               
+            
+            
+               180
+               180
+               Nudibranch positioning (T = Porites rus, C = seawater control, M = middle, AKA no choice) in the flume after 180 s
+               string
+               
+                  
+                     
+                        
+                           
+                              C
+                              Seawater control
+                           
+                           
+                              M
+                              Middle
+                           
+                           
+                              T
+                              Porites rus
+                           
+                        
+                     
+                  
+               
+            
+            
+               210
+               210
+               Nudibranch positioning (T = Porites rus, C = seawater control, M = middle, AKA no choice) in the flume after 210 s
+               string
+               
+                  
+                     
+                        
+                           
+                              C
+                              Seawater control
+                           
+                           
+                              M
+                              Middle
+                           
+                           
+                              T
+                              Porites rus
+                           
+                        
+                     
+                  
+               
+            
+            
+               240
+               240
+               Nudibranch positioning (T = Porites rus, C = seawater control, M = middle, AKA no choice) in the flume after 240 s
+               string
+               
+                  
+                     
+                        
+                           
+                              C
+                              Seawater control
+                           
+                           
+                              M
+                              Middle
+                           
+                           
+                              T
+                              Porites rus
+                           
+                        
+                     
+                  
+               
+            
+            
+               270
+               270
+               Nudibranch positioning (T = Porites rus, C = seawater control, M = middle, AKA no choice) in the flume after 270 s
+               string
+               
+                  
+                     
+                        
+                           
+                              C
+                              Seawater control
+                           
+                           
+                              M
+                              Middle
+                           
+                           
+                              T
+                              Porites rus
+                           
+                        
+                     
+                  
+               
+            
+            
+               300
+               300
+               Nudibranch positioning (T = Porites rus, C = seawater control, M = middle, AKA no choice) in the flume after 300 s
+               string
+               
+                  
+                     
+                        
+                           
+                              C
+                              Seawater control
+                           
+                           
+                              M
+                              Middle
+                           
+                           
+                              T
+                              Porites rus
+                           
+                        
+                     
+                  
+               
+            
+            
+               330
+               330
+               Nudibranch positioning (T = Porites rus, C = seawater control, M = middle, AKA no choice) in the flume after 330 s
+               string
+               
+                  
+                     
+                        
+                           
+                              C
+                              Seawater control
+                           
+                           
+                              M
+                              Middle
+                           
+                           
+                              T
+                              Porites rus
+                           
+                        
+                     
+                  
+               
+            
+            
+               360
+               360
+               Nudibranch positioning (T = Porites rus, C = seawater control, M = middle, AKA no choice) in the flume after 360 s
+               string
+               
+                  
+                     
+                        
+                           
+                              C
+                              Seawater control
+                           
+                           
+                              M
+                              Middle
+                           
+                           
+                              T
+                              Porites rus
+                           
+                        
+                     
+                  
+               
+            
+            
+               390
+               390
+               Nudibranch positioning (T = Porites rus, C = seawater control, M = middle, AKA no choice) in the flume after 390 s
+               string
+               
+                  
+                     
+                        
+                           
+                              C
+                              Seawater control
+                           
+                           
+                              M
+                              Middle
+                           
+                           
+                              T
+                              Porites rus
+                           
+                        
+                     
+                  
+               
+            
+            
+               420
+               420
+               Nudibranch positioning (T = Porites rus, C = seawater control, M = middle, AKA no choice) in the flume after 420 s
+               string
+               
+                  
+                     
+                        
+                           
+                              C
+                              Seawater control
+                           
+                           
+                              M
+                              Middle
+                           
+                           
+                              T
+                              Porites rus
+                           
+                        
+                     
+                  
+               
+            
+            
+               450
+               450
+               Nudibranch positioning (T = Porites rus, C = seawater control, M = middle, AKA no choice) in the flume after 450 s
+               string
+               
+                  
+                     
+                        
+                           
+                              C
+                              Seawater control
+                           
+                           
+                              M
+                              Middle
+                           
+                           
+                              T
+                              Porites rus
+                           
+                        
+                     
+                  
+               
+            
+            
+               480
+               480
+               Nudibranch positioning (T = Porites rus, C = seawater control, M = middle, AKA no choice) in the flume after 480 s
+               string
+               
+                  
+                     
+                        
+                           
+                              C
+                              Seawater control
+                           
+                           
+                              M
+                              Middle
+                           
+                           
+                              T
+                              Porites rus
+                           
+                        
+                     
+                  
+               
+            
+            
+               510
+               510
+               Nudibranch positioning (T = Porites rus, C = seawater control, M = middle, AKA no choice) in the flume after 510 s
+               string
+               
+                  
+                     
+                        
+                           
+                              C
+                              Seawater control
+                           
+                           
+                              M
+                              Middle
+                           
+                           
+                              T
+                              Porites rus
+                           
+                        
+                     
+                  
+               
+            
+            
+               540
+               540
+               Nudibranch positioning (T = Porites rus, C = seawater control, M = middle, AKA no choice) in the flume after 540 s
+               string
+               
+                  
+                     
+                        
+                           
+                              C
+                              Seawater control
+                           
+                           
+                              M
+                              Middle
+                           
+                           
+                              T
+                              Porites rus
+                           
+                        
+                     
+                  
+               
+            
+            
+               570
+               570
+               Nudibranch positioning (T = Porites rus, C = seawater control, M = middle, AKA no choice) in the flume after 570 s
+               string
+               
+                  
+                     
+                        
+                           
+                              C
+                              Seawater control
+                           
+                           
+                              M
+                              Middle
+                           
+                           
+                              T
+                              Porites rus
+                           
+                        
+                     
+                  
+               
+            
+            
+               600
+               600
+               Nudibranch positioning (T = Porites rus, C = seawater control, M = middle, AKA no choice) in the flume after 600 s
+               string
+               
+                  
+                     
+                        
+                           
+                              C
+                              Seawater control
+                           
+                           
+                              M
+                              Middle
+                           
+                           
+                              T
+                              Porites rus
+                           
+                        
+                     
+                  
+               
+            
+            
+               630
+               630
+               Nudibranch positioning (T = Porites rus, C = seawater control, M = middle, AKA no choice) in the flume after 630 s
+               string
+               
+                  
+                     
+                        
+                           
+                              C
+                              Seawater control
+                           
+                           
+                              M
+                              Middle
+                           
+                           
+                              T
+                              Porites rus
+                           
+                        
+                     
+                  
+               
+            
+            
+               660
+               660
+               Nudibranch positioning (T = Porites rus, C = seawater control, M = middle, AKA no choice) in the flume after 660 s
+               string
+               
+                  
+                     
+                        
+                           
+                              C
+                              Seawater control
+                           
+                           
+                              M
+                              Middle
+                           
+                           
+                              T
+                              Porites rus
+                           
+                        
+                     
+                  
+               
+            
+            
+               690
+               690
+               Nudibranch positioning (T = Porites rus, C = seawater control, M = middle, AKA no choice) in the flume after 690 s
+               string
+               
+                  
+                     
+                        
+                           
+                              C
+                              Seawater control
+                           
+                           
+                              M
+                              Middle
+                           
+                           
+                              T
+                              Porites rus
+                           
+                        
+                     
+                  
+               
+            
+            
+               720
+               720
+               Nudibranch positioning (T = Porites rus, C = seawater control, M = middle, AKA no choice) in the flume after 720 s
+               string
+               
+                  
+                     
+                        
+                           
+                              C
+                              Seawater control
+                           
+                           
+                              M
+                              Middle
+                           
+                           
+                              T
+                              Porites rus
+                           
+                        
+                     
+                  
+               
+            
+            
+               750
+               750
+               Nudibranch positioning (T = Porites rus, C = seawater control, M = middle, AKA no choice) in the flume after 750 s
+               string
+               
+                  
+                     
+                        
+                           
+                              C
+                              Seawater control
+                           
+                           
+                              M
+                              Middle
+                           
+                           
+                              T
+                              Porites rus
+                           
+                        
+                     
+                  
+               
+            
+            
+               780
+               780
+               Nudibranch positioning (T = Porites rus, C = seawater control, M = middle, AKA no choice) in the flume after 780 s
+               string
+               
+                  
+                     
+                        
+                           
+                              C
+                              Seawater control
+                           
+                           
+                              M
+                              Middle
+                           
+                           
+                              T
+                              Porites rus
+                           
+                        
+                     
+                  
+               
+            
+            
+               810
+               810
+               Nudibranch positioning (T = Porites rus, C = seawater control, M = middle, AKA no choice) in the flume after 810 s
+               string
+               
+                  
+                     
+                        
+                           
+                              C
+                              Seawater control
+                           
+                           
+                              M
+                              Middle
+                           
+                           
+                              T
+                              Porites rus
+                           
+                        
+                     
+                  
+               
+            
+            
+               840
+               840
+               Nudibranch positioning (T = Porites rus, C = seawater control, M = middle, AKA no choice) in the flume after 840 s
+               string
+               
+                  
+                     
+                        
+                           
+                              C
+                              Seawater control
+                           
+                           
+                              M
+                              Middle
+                           
+                           
+                              T
+                              Porites rus
+                           
+                        
+                     
+                  
+               
+            
+            
+               870
+               870
+               Nudibranch positioning (T = Porites rus, C = seawater control, M = middle, AKA no choice) in the flume after 870 s
+               string
+               
+                  
+                     
+                        
+                           
+                              C
+                              Seawater control
+                           
+                           
+                              M
+                              Middle
+                           
+                           
+                              T
+                              Porites rus
+                           
+                        
+                     
+                  
+               
+            
+            
+               900
+               900
+               Nudibranch positioning (T = Porites rus, C = seawater control, M = middle, AKA no choice) in the flume after 900 s
+               string
+               
+                  
+                     
+                        
+                           
+                              C
+                              Seawater control
+                           
+                           
+                              M
+                              Middle
+                           
+                           
+                              T
+                              Porites rus
+                           
+                        
+                     
+                  
+               
+            
+            
+               TotalCueBoth
+               TotalCueBoth
+               Timepoints (30s intervals) spent in the Porites rus coral cue over both trials for that individual
+               integer
+               
+                  
+                     
+                        number
+                     
+                     
+                        integer
+                     
+                  
+               
+               
+                  http://qudt.org/schema/qudt/hasUnit
+                  http://qudt.org/vocab/unit/NUM
+               
+            
+            
+               PercentCueBoth
+               PercentCueBoth
+               Percent of total time spent in the Porites rus coral cue over both trials for that individual
+               float
+               
+                  
+                     
+                        percent
+                     
+                     
+                        real
+                     
+                  
+               
+               
+                  http://qudt.org/schema/qudt/hasUnit
+                  http://qudt.org/vocab/unit/PERCENT
+               
+            
+            
+               PercentCueAdj
+               PercentCueAdj
+               Percent time spent in the Porites rus coral cue over both trials with timepoints spent in the middle (no choice) removed
+               float
+               
+                  
+                     
+                        percent
+                     
+                     
+                        real
+                     
+                  
+               
+               
+                  http://qudt.org/schema/qudt/hasUnit
+                  http://qudt.org/vocab/unit/PERCENT
+               
+            
+            
+               TotalMid
+               TotalMid
+               Timepoints (30s intervals) spent in the middle (no choice) over both trials for that individual
+               integer
+               
+                  
+                     
+                        number
+                     
+                     
+                        integer
+                     
+                  
+               
+               
+                  http://qudt.org/schema/qudt/hasUnit
+                  http://qudt.org/vocab/unit/NUM
+               
+            
+         
+         no
+         40
+      
+   
+   
+      
+         
+      
+   
+   
+      
+         
+      
+   
