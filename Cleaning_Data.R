@@ -18,3 +18,5 @@ view(ChoiceAssays)
 CleanChoiceData <- select(ChoiceAssays, Bleached_choice_45min, Bleached_choice_17hrs)
 
 view(CleanChoiceData)
+
+write.csv(CleanChoiceData, "CleanChoiceData.csv")
