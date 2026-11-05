@@ -5,6 +5,8 @@ TenelliaGrowthData <- read_csv("raw data/knb-lter-mcr.2018.1/TenelliaGrowthData.
 
 CleanGrowthData<- select(TenelliaGrowthData,Treatment,Mortality,Start_Length_mm,End_Length_mm)
 
+write.csv(CleanGrowthData, "CleanGrowthData.csv")
+
 
 ##Cleaning dara for H1 
 library(tidyverse)
