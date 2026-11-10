@@ -20,3 +20,15 @@ CleanChoiceData <- select(ChoiceAssays, Bleached_choice_45min, Bleached_choice_1
 view(CleanChoiceData)
 
 write.csv(CleanChoiceData, "CleanChoiceData.csv")
+
+## Making dataset for total growth (H2)
+
+##Only slugs that survived to final measurement
+LivingSlugs <- filter(CleanGrowthData, Mortality==0)
+
+##Calculate total growth
+Growth<- LivingSlugs |> mutate(Total_Growth_mm=((End_Length_mm)-(Start_Length_mm)))
+
+TotalGrowthData<- select(Growth, Treatment,Total_Growth_mm)
+
+write.csv(TotalGrowthData,"TotalGrowthData.csv")
