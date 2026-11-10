@@ -51,6 +51,6 @@ ggplot(choice_summary, aes(x = Choice, y = Percent, fill = Choice)) +
     x = "Coral Choice",
     y = "Nudibranchs (%)"
   ) +
-  scale_fill_viridis_d(option = "plasma") +
+  scale_fill_viridis_d() +
   theme_bw() +
   theme(legend.position = "none")
