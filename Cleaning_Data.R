@@ -8,7 +8,7 @@ CleanGrowthData<- select(TenelliaGrowthData,Treatment,Mortality,Start_Length_mm,
 write.csv(CleanGrowthData, "CleanGrowthData.csv")
 
 
-##Cleaning dara for H1 
+##Cleaning data for H1 
 library(tidyverse)
 
 ChoiceAssays <- read_csv("raw data/knb-lter-mcr.2018.1/AllTenelliaChoiceAssays2021.csv")
