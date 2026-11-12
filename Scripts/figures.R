@@ -8,7 +8,7 @@ library(tidyr)
 # Figure 1 for hypothesis 1
 
 # Load clean data 
-choice <- read.csv("CleanChoiceData.csv")
+choice <- read.csv("Clean Data/CleanChoiceData.csv")
 
 # Keep relevant nudibranchs
 choice_data <- choice |>
@@ -46,11 +46,47 @@ ggplot(choice_summary, aes(x = Choice, y = Percent, fill = Choice)) +
   geom_text(aes(label = paste0(round(Percent, 1), "%")),
             vjust = -0.5) +
   facet_wrap(~Time) +
-  labs(
-    title = "Nudibranch Coral Preference",
-    x = "Coral Choice",
-    y = "Nudibranchs (%)"
+  labs(x = "Coral Type",
+    y = "Nudibranchs Choice (%)"
   ) +
   scale_fill_viridis_d() +
   theme_bw() +
   theme(legend.position = "none")
+
+
+# Figure 2 for hypothesis 2
+
+# Load cleaned data
+growth <- read.csv("Clean Data/CleanGrowthData.csv")
+
+# Keep healthy and bleached coral
+rus_data <- growth |>
+  filter(Treatment %in% c("rus_healthy", "rus_bleached")) |>
+  filter(!is.na(Mortality)) |>
+  mutate(Treatment = recode(Treatment,
+                            "rus_healthy" = "Healthy P. rus",
+                            "rus_bleached" = "Bleached P. rus"))
+
+# Calculate mortality percentages
+mortality_summary <- rus_data |>
+  group_by(Treatment) |>
+  summarise(Percent = mean(Mortality) * 100)
+
+# Put healthy first
+mortality_summary$Treatment <- factor(
+  mortality_summary$Treatment,
+  levels = c("Healthy P. rus", "Bleached P. rus")
+)
+
+# Graph
+ggplot(mortality_summary,
+       aes(x = Treatment, y = Percent, fill = Treatment)) +
+  geom_col() +
+  geom_text(aes(label = paste0(round(Percent, 1), "%")),
+            vjust = -0.5) +
+  labs(x = "Coral Type",
+    y = " Nudibranch Mortality (%)"
+  ) +
+  theme_bw() +
+  theme(legend.position = "none") +
+  scale_fill_viridis_d()
