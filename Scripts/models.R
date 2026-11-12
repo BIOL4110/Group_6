@@ -11,3 +11,40 @@ binom.test(x = 7,
            p = 0.5)
 
 # H2: Binary logistic regression 
+
+library(dplyr)
+library(broom)
+
+# Load cleaned data
+growth <- read.csv("Clean Data/CleanGrowthData.csv")
+
+# Keep healthy and bleached coral
+rus_data <- growth |>
+  filter(Treatment %in% c("rus_healthy", "rus_bleached")) |>
+  filter(!is.na(Mortality)) |>
+  mutate(
+    Treatment = factor(
+      Treatment,
+      levels = c("rus_healthy", "rus_bleached"),
+      labels = c("Healthy", "Bleached")
+    )
+  )
+
+# Binary logistic regression
+model_H2 <- glm(
+  Mortality ~ Treatment,
+  data = rus_data,
+  family = binomial
+)
+
+# Test hypothesis
+summary(model_H2)
+
+# Coefficients and 95% confidence intervals
+tidy(model_H2, conf.int = TRUE)
+
+# Overall model summary
+glance(model_H2)
+
+# Odds ratios and 95% confidence intervals
+tidy(model_H2, conf.int = TRUE, exponentiate = TRUE)
