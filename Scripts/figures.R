@@ -4,8 +4,10 @@
 library(dplyr)
 library(ggplot2)
 library(tidyr)
+library(broom)
+library(tidyverse)
 
-# Figure 1 for hypothesis 1
+### Figure 1 for hypothesis 1
 
 # Load clean data 
 choice <- read.csv("Clean Data/CleanChoiceData.csv")
@@ -16,18 +18,13 @@ choice_data <- choice |>
 
 # Organize data
 choice_summary <- choice_data |>
-  pivot_longer(
-    cols = c(Bleached_choice_45min, Bleached_choice_17hrs),
+  pivot_longer(cols = c(Bleached_choice_45min, Bleached_choice_17hrs),
     names_to = "Time",
-    values_to = "Choice"
-  ) |>
-  mutate(
-    Choice = case_when(
+    values_to = "Choice") |>
+  mutate(Choice = case_when(
       Choice == "H" ~ "Healthy",
       Choice == "B" ~ "Bleached",
-      TRUE ~ "No Choice"
-    )
-  ) |>
+      TRUE ~ "No Choice" )) |>
   count(Time, Choice) |>
   group_by(Time) |>
   mutate(Percent = n / sum(n) * 100) |>
@@ -37,24 +34,20 @@ choice_summary <- choice_data |>
 choice_summary$Time <- factor(
   choice_summary$Time,
   levels = c("Bleached_choice_45min", "Bleached_choice_17hrs"),
-  labels = c("45 mins", "17 hr")
-)
+  labels = c("45 mins", "17 hr"))
 
-# Graph
+# H1 Graph
 ggplot(choice_summary, aes(x = Choice, y = Percent, fill = Choice)) +
   geom_col() +
-  geom_text(aes(label = paste0(round(Percent, 1), "%")),
-            vjust = -0.5) +
+  geom_text(aes(label = paste0(round(Percent, 1), "%")), vjust = -0.5) +
   facet_wrap(~Time) +
-  labs(x = "Coral Type",
-    y = "Nudibranchs Choice (%)"
-  ) +
+  labs(x = "Coral Type", y = "Nudibranchs Choice (%)" ) +
   scale_fill_viridis_d() +
   theme_bw() +
   theme(legend.position = "none")
 
 
-# Figure 2 for hypothesis 2
+### Figure 2 for hypothesis 2
 
 # Load cleaned data
 growth <- read.csv("Clean Data/CleanGrowthData.csv")
@@ -63,30 +56,44 @@ growth <- read.csv("Clean Data/CleanGrowthData.csv")
 rus_data <- growth |>
   filter(Treatment %in% c("rus_healthy", "rus_bleached")) |>
   filter(!is.na(Mortality)) |>
-  mutate(Treatment = recode(Treatment,
-                            "rus_healthy" = "Healthy P. rus",
-                            "rus_bleached" = "Bleached P. rus"))
+  mutate(Treatment = factor(Treatment,
+      levels = c("rus_healthy", "rus_bleached"),
+      labels = c("Healthy rus", "Bleached rus")))
 
 # Calculate mortality percentages
 mortality_summary <- rus_data |>
   group_by(Treatment) |>
   summarise(Percent = mean(Mortality) * 100)
 
-# Put healthy first
-mortality_summary$Treatment <- factor(
-  mortality_summary$Treatment,
-  levels = c("Healthy P. rus", "Bleached P. rus")
-)
-
-# Graph
-ggplot(mortality_summary,
-       aes(x = Treatment, y = Percent, fill = Treatment)) +
+# H2 Graph
+ggplot(mortality_summary,aes(x = Treatment, y = Percent, fill = Treatment)) +
   geom_col() +
-  geom_text(aes(label = paste0(round(Percent, 1), "%")),
-            vjust = -0.5) +
-  labs(x = "Coral Type",
-    y = " Nudibranch Mortality (%)"
-  ) +
+  geom_text(aes(label = paste0(round(Percent, 1), "%")), vjust = -0.5) +
+  labs(x = "Coral Type", y = " Nudibranch Mortality (%)") +
   theme_bw() +
   theme(legend.position = "none") +
   scale_fill_viridis_d()
+
+### Figure 3 for hypothesis 3
+
+# Load cleaned data
+growth_H3 <- read.csv("Clean Data/TotalGrowthData.csv")
+
+# Rename and order treatments
+growth_H3 <- growth_H3 |>
+  mutate(Treatment = factor(Treatment,
+      levels = c("rus_healthy", "rus_bleached",
+                 "lobata_healthy", "pulchra_healthy"),
+      labels = c("Healthy rus", "Bleached rus",
+                 "Healthy lobata", "Healthy pulchra")))
+
+# H3 Graph
+ggplot(growth_H3,aes(x = Treatment, y = Total_Growth_mm, fill = Treatment)) +
+  geom_boxplot(alpha = 0.6, outlier.shape = NA) +
+  geom_jitter(position = position_jitter(width = 0.15, seed = 123), size = 1.5) +
+  geom_hline(yintercept = 0, linetype = "dashed") +
+  labs(x = "Coral Treatment",y = "Total Growth (mm)") +
+  theme_bw() +
+  scale_fill_viridis_d()+
+  theme(legend.position = "none")
+   
