@@ -1,4 +1,4 @@
-# H1: Binomial Tests 
+### H1: Binomial Tests 
 
 # 45 minute coral preference 
 binom.test(x = 5,
@@ -10,7 +10,7 @@ binom.test(x = 7,
            n = 17,
            p = 0.5)
 
-# H2: Binary logistic regression 
+### H2: Binary logistic regression 
 
 library(dplyr)
 library(broom)
@@ -48,3 +48,24 @@ glance(model_H2)
 
 # Odds ratios and 95% confidence intervals
 tidy(model_H2, conf.int = TRUE, exponentiate = TRUE)
+
+### H3: Linear regression 
+
+# Load cleaned data
+growth_H3 <- read.csv("Clean Data/TotalGrowthData.csv")
+
+# Set healthy rus as reference
+growth_H3$Treatment <- relevel(factor(growth_H3$Treatment),
+  ref = "rus_healthy")
+
+# Linear regression
+model_H3 <- lm(Total_Growth_mm ~ Treatment, data = growth_H3)
+
+# View results
+summary(model_H3)
+
+# 95% confidence intervals
+tidy(model_H3, conf.int = TRUE)
+
+# R-squared
+glance(model_H3)
