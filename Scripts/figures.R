@@ -12,7 +12,7 @@ library(ggpattern)
 ### Figure 1 for hypothesis 1
 
 # Load clean data 
-choice <- read.csv("Clean Data/CleanChoiceData.csv")
+choice <- read.csv("Data/Clean Data/CleanChoiceData.csv")
 
 # Keep relevant nudibranchs
 choice_data <- choice |>
@@ -80,7 +80,7 @@ ggplot(mortality_summary,aes(x = Treatment, y = Percent, fill = Treatment, patte
 ### Figure 3 for hypothesis 3
 
 # Load cleaned data
-growth_H3 <- read.csv("Clean Data/TotalGrowthData.csv")
+growth_H3 <- read.csv("Data/Clean Data/TotalGrowthData.csv")
 
 # Rename and order treatments
 growth_H3 <- growth_H3 |>
@@ -100,3 +100,5 @@ ggplot(growth_H3,aes(x = Treatment, y = Total_Growth_mm, fill = Treatment)) +
   scale_fill_viridis_d()+
   theme(legend.position = "none")
  
+
+
