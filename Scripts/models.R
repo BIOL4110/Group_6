@@ -1,14 +1,16 @@
-### H1: Binomial Tests 
+### H1: One-sided Binomial Tests 
 
 # 45 minute coral preference 
 binom.test(x = 5,
            n = 11,
-           p = 0.5)
+           p = 0.5,
+           alternative = "greater")
 
 # 17 hour coral preference
 binom.test(x = 7,
            n = 17,
-           p = 0.5)
+           p = 0.5,
+           alternative = "greater")
 
 ### H2: Binary logistic regression 
 
@@ -16,7 +18,7 @@ library(dplyr)
 library(broom)
 
 # Load cleaned data
-growth <- read.csv("Clean Data/CleanGrowthData.csv")
+growth <- read.csv("Data/Clean Data/CleanGrowthData.csv")
 
 # Keep healthy and bleached coral
 rus_data <- growth |>
@@ -52,7 +54,7 @@ tidy(model_H2, conf.int = TRUE, exponentiate = TRUE)
 ### H3: Linear regression 
 
 # Load cleaned data
-growth_H3 <- read.csv("Clean Data/TotalGrowthData.csv")
+growth_H3 <- read.csv("Data/Clean Data/TotalGrowthData.csv")
 
 # Set healthy rus as reference
 growth_H3$Treatment <- relevel(factor(growth_H3$Treatment),

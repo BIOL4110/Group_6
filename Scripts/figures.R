@@ -12,7 +12,7 @@ library(ggpattern)
 ### Figure 1 for hypothesis 1
 
 # Load clean data 
-choice <- read.csv("Clean Data/CleanChoiceData.csv")
+choice <- read.csv("Data/Clean Data/CleanChoiceData.csv")
 
 # Keep relevant nudibranchs
 choice_data <- choice |>
@@ -43,7 +43,7 @@ ggplot(choice_summary, aes(x = Choice, y = Percent, fill = Choice, pattern = Cho
   geom_col_pattern() +
   geom_text(aes(label = paste0(round(Percent, 1), "%")), vjust = -0.5) +
   facet_wrap(~Time) +
-  labs(x = "Coral Type", y = "Nudibranchs Choice (%)") +
+  labs(x = "Coral Type", y = "Nudibranch Choice (%)") +
   scale_fill_viridis_d() +
   scale_pattern_manual(values = c("stripe", "circle", "none")) +
   theme_bw() +
@@ -52,7 +52,7 @@ ggplot(choice_summary, aes(x = Choice, y = Percent, fill = Choice, pattern = Cho
 ### Figure 2 for hypothesis 2
 
 # Load cleaned data
-growth <- read.csv("Clean Data/CleanGrowthData.csv")
+growth <- read.csv("Data/Clean Data/CleanGrowthData.csv")
 
 # Keep healthy and bleached coral
 rus_data <- growth |>
@@ -80,7 +80,7 @@ ggplot(mortality_summary,aes(x = Treatment, y = Percent, fill = Treatment, patte
 ### Figure 3 for hypothesis 3
 
 # Load cleaned data
-growth_H3 <- read.csv("Clean Data/TotalGrowthData.csv")
+growth_H3 <- read.csv("Data/Clean Data/TotalGrowthData.csv")
 
 # Rename and order treatments
 growth_H3 <- growth_H3 |>
@@ -100,3 +100,4 @@ ggplot(growth_H3,aes(x = Treatment, y = Total_Growth_mm, fill = Treatment)) +
   scale_fill_viridis_d()+
   theme(legend.position = "none")
  
+
