@@ -101,3 +101,7 @@ ggplot(growth_H3,aes(x = Treatment, y = Total_Growth_mm, fill = Treatment)) +
   theme(legend.position = "none")
  
 
+<<<<<<< HEAD
+=======
+
+>>>>>>> 40d52b0629f34ac3e10aac29e598b1319c2ac925
