@@ -21,7 +21,7 @@ view(CleanChoiceData)
 
 write.csv(CleanChoiceData, "CleanChoiceData.csv")
 
-## Making dataset for total growth (H2)
+## Making dataset for total growth (H3)
 
 ##Only slugs that survived to final measurement
 LivingSlugs <- filter(CleanGrowthData, Mortality==0)
