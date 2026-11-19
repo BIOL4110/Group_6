@@ -6,6 +6,8 @@ library(ggplot2)
 library(tidyr)
 library(broom)
 library(tidyverse)
+library(ggpattern)
+
 
 ### Figure 1 for hypothesis 1
 
@@ -37,15 +39,15 @@ choice_summary$Time <- factor(
   labels = c("45 mins", "17 hr"))
 
 # H1 Graph
-ggplot(choice_summary, aes(x = Choice, y = Percent, fill = Choice)) +
-  geom_col() +
+ggplot(choice_summary, aes(x = Choice, y = Percent, fill = Choice, pattern = Choice)) +
+  geom_col_pattern() +
   geom_text(aes(label = paste0(round(Percent, 1), "%")), vjust = -0.5) +
   facet_wrap(~Time) +
-  labs(x = "Coral Type", y = "Nudibranchs Choice (%)" ) +
+  labs(x = "Coral Type", y = "Nudibranchs Choice (%)") +
   scale_fill_viridis_d() +
+  scale_pattern_manual(values = c("stripe", "circle", "none")) +
   theme_bw() +
   theme(legend.position = "none")
-
 
 ### Figure 2 for hypothesis 2
 
@@ -66,13 +68,14 @@ mortality_summary <- rus_data |>
   summarise(Percent = mean(Mortality) * 100)
 
 # H2 Graph
-ggplot(mortality_summary,aes(x = Treatment, y = Percent, fill = Treatment)) +
-  geom_col() +
+ggplot(mortality_summary,aes(x = Treatment, y = Percent, fill = Treatment, pattern = Treatment)) +
+  geom_col_pattern() +
   geom_text(aes(label = paste0(round(Percent, 1), "%")), vjust = -0.5) +
   labs(x = "Coral Type", y = " Nudibranch Mortality (%)") +
   theme_bw() +
   theme(legend.position = "none") +
-  scale_fill_viridis_d()
+  scale_fill_viridis_d()+
+  scale_pattern_manual(values = c("stripe", "circle"))
 
 ### Figure 3 for hypothesis 3
 
@@ -96,4 +99,4 @@ ggplot(growth_H3,aes(x = Treatment, y = Total_Growth_mm, fill = Treatment)) +
   theme_bw() +
   scale_fill_viridis_d()+
   theme(legend.position = "none")
-   
+ 
