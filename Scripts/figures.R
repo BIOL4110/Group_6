@@ -100,5 +100,33 @@ ggplot(growth_H3,aes(x = fct_reorder(Treatment, Total_Growth_mm, .desc = TRUE), 
   theme_bw() +
   scale_fill_viridis_d()+
   theme(legend.position = "none")
+
+## Figure for looking into coral they don't naturally feed on
+
+# Load cleaned data
+growth <- read.csv("Data/Clean Data/CleanGrowthData.csv")
+
+# Keep healthy and bleached coral
+mortality_data <- growth |>
+  filter(Treatment %in% c("rus_healthy", "rus_bleached","pulchra_healthy")) |>
+  filter(!is.na(Mortality)) |>
+  mutate(Treatment = factor(Treatment,
+                            levels = c("rus_healthy", "rus_bleached", "pulchra_healthy"),
+                            labels = c("Healthy rus", "Bleached rus","Healthy pulchra")))
+
+# Calculate mortality percentages
+mortality_summary <- mortality_data |>
+  group_by(Treatment) |>
+  summarise(Percent = mean(Mortality) * 100)
+
+#Graph
+ggplot(mortality_summary,aes(x = Treatment, y = Percent, fill = Treatment, pattern = Treatment)) +
+  geom_col_pattern() +
+  geom_text(aes(label = paste0(round(Percent, 1), "%")), vjust = -0.5) +
+  labs(x = "Coral Type", y = " Nudibranch Mortality (%)") +
+  theme_bw() +
+  theme(legend.position = "none") +
+  scale_fill_viridis_d()+
+  scale_pattern_manual(values = c("stripe", "circle","none"))
  
 
