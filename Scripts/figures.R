@@ -89,9 +89,10 @@ growth_H3 <- growth_H3 |>
                  "lobata_healthy", "pulchra_healthy"),
       labels = c("Healthy rus", "Bleached rus",
                  "Healthy lobata", "Healthy pulchra")))
+str(growth_H3)
 
 # H3 Graph
-ggplot(growth_H3,aes(x = Treatment, y = Total_Growth_mm, fill = Treatment)) +
+ggplot(growth_H3,aes(x = fct_reorder(Treatment, Total_Growth_mm, .desc = TRUE), y = Total_Growth_mm, fill = Treatment)) +
   geom_boxplot(alpha = 0.6, outlier.shape = NA) +
   geom_jitter(position = position_jitter(width = 0.15, seed = 123), size = 1.5) +
   geom_hline(yintercept = 0, linetype = "dashed") +
@@ -101,7 +102,3 @@ ggplot(growth_H3,aes(x = Treatment, y = Total_Growth_mm, fill = Treatment)) +
   theme(legend.position = "none")
  
 
-<<<<<<< HEAD
-=======
-
->>>>>>> 40d52b0629f34ac3e10aac29e598b1319c2ac925
