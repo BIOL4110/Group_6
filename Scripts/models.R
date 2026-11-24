@@ -20,7 +20,9 @@ library(broom)
 # Load cleaned data
 growth <- read.csv("Data/Clean Data/CleanGrowthData.csv")
 
-# Keep healthy and bleached coral
+# Keep only healthy and bleached rus treatments
+# Remove individuals with missing mortality data
+# Rename treatments and set healthy coral as the reference group
 rus_data <- growth |>
   filter(Treatment %in% c("rus_healthy", "rus_bleached")) |>
   filter(!is.na(Mortality)) |>
@@ -32,21 +34,15 @@ rus_data <- growth |>
     )
   )
 
-# Binary logistic regression
+# Run a binary logistic regression to test whether coral treatment affects nudibranch mortality (0 = alive, 1 = dead)
 model_H2 <- glm(
   Mortality ~ Treatment,
   data = rus_data,
   family = binomial
 )
 
-# Test hypothesis
+# Obtain coefficients and p-values
 summary(model_H2)
-
-# Coefficients and 95% confidence intervals
-tidy(model_H2, conf.int = TRUE)
-
-# Overall model summary
-glance(model_H2)
 
 # Odds ratios and 95% confidence intervals
 tidy(model_H2, conf.int = TRUE, exponentiate = TRUE)
@@ -60,14 +56,14 @@ growth_H3 <- read.csv("Data/Clean Data/TotalGrowthData.csv")
 growth_H3$Treatment <- relevel(factor(growth_H3$Treatment),
   ref = "rus_healthy")
 
-# Linear regression
+# Test the effect of coral treatment on nudibranch growth
 model_H3 <- lm(Total_Growth_mm ~ Treatment, data = growth_H3)
 
-# View results
+# Obtain coefficients, p-values, F-statistic and R-squared
 summary(model_H3)
 
-# 95% confidence intervals
+# Obtain coefficient estimates and 95% confidence intervals
 tidy(model_H3, conf.int = TRUE)
 
-# R-squared
-glance(model_H3)
+# Check linear regression assumptions
+plot(model_H3)
