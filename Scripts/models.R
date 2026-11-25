@@ -47,6 +47,9 @@ summary(model_H2)
 # Odds ratios and 95% confidence intervals
 tidy(model_H2, conf.int = TRUE, exponentiate = TRUE)
 
+# Calculate McFadden's pseudo-R-squared
+1 - (model_H2$deviance / model_H2$null.deviance)
+
 ### H3: Linear regression 
 
 # Load cleaned data
@@ -67,3 +70,19 @@ tidy(model_H3, conf.int = TRUE)
 
 # Check linear regression assumptions
 plot(model_H3)
+
+# Looking into if healthy pulchra has an effect
+
+# Set healthy pulchra as the reference group
+growth_H3$Treatment <- relevel(factor(growth_H3$Treatment),
+                               ref = "pulchra_healthy")
+
+# Run linear regression
+model_H3_pulchra <- lm(Total_Growth_mm ~ Treatment, data = growth_H3)
+
+# Obtain model results
+summary(model_H3_pulchra)
+
+# Obtain coefficient estimates and 95% confidence intervals
+tidy(model_H3_pulchra, conf.int = TRUE)
+
