@@ -49,6 +49,10 @@ ggplot(choice_summary, aes(x = Choice, y = Percent, fill = Choice, pattern = Cho
   theme_bw() +
   theme(legend.position = "none")
 
+# Save
+  ggsave("output/Figure1_H1.png",
+       width = 8, height = 6, dpi = 300)
+
 ### Figure 2 for hypothesis 2
 
 # Load cleaned data
@@ -76,6 +80,9 @@ ggplot(mortality_summary,aes(x = Treatment, y = Percent, fill = Treatment, patte
   theme(legend.position = "none") +
   scale_fill_viridis_d()+
   scale_pattern_manual(values = c("stripe", "circle"))
+# Save
+ggsave("output/Figure2_H2.png",
+       width = 8, height = 6, dpi = 300)
 
 ### Figure 3 for hypothesis 3
 
@@ -100,6 +107,9 @@ ggplot(growth_H3,aes(x = fct_reorder(Treatment, Total_Growth_mm, .desc = TRUE), 
   theme_bw() +
   scale_fill_viridis_d()+
   theme(legend.position = "none")
+# Save
+ggsave("output/Figure3_H3.png",
+       width = 8, height = 6, dpi = 300)
 
 ## Figure for looking into coral they don't naturally feed on
 
