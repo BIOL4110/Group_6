@@ -139,4 +139,6 @@ ggplot(mortality_summary,aes(x = Treatment, y = Percent, fill = Treatment, patte
   scale_fill_viridis_d()+
   scale_pattern_manual(values = c("stripe", "circle","none"))
  
-
+# Save
+ggsave("output/Figure4_H3.png",
+       width = 8, height = 6, dpi = 300)
