@@ -1,5 +1,6 @@
 ### H1: One-sided Binomial Tests 
 
+
 # 45 minute coral preference 
 binom.test(x = 5,
            n = 11,
