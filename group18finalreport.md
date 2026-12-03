@@ -1,6 +1,6 @@
 The impacts of coral bleaching on nudibranch survival and development
 
-Group 6 | Section 2
+Group 6 | Section 2 
 
 [BIOL4110/Group_6: Group Project for BIOL 4110](https://github.com/BIOL4110/Group_6)
 
