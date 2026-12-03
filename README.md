@@ -6,8 +6,8 @@ Group Project for BIOL 4110
 Run files in the following order:
 1. raw data (folder)
 2. Cleaning_Data
-3. Figures
-4. Models
+3. figures
+4. models
 
 Tatum Moskal 1291836
 Corry Fanelli 1278284
