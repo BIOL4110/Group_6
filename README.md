@@ -3,6 +3,11 @@ Group Project for BIOL 4110
 
 [team_agreement.md](https://github.com/BIOL4110/Group_6/blob/main/team_agreement.md)
 
+Run files in the following order:
+1. Cleaning_Data
+2. Figures
+3. Models
+
 Tatum Moskal 1291836
 Corry Fanelli 1278284
 Sydney Eveline 1221354
